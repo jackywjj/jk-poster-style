@@ -1,0 +1,8 @@
+/tools/
+/archive/*/originals/
+/archive/.pending-*/
+/output/
+.DS_Store
+._*
+__pycache__/
+node_modules/

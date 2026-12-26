@@ -1,0 +1,472 @@
+{
+  "batch": "2026-12-26-01",
+  "items": [
+    {
+      "name": "00-p02.png",
+      "width": 1024,
+      "height": 1792,
+      "sha256": "53d1b552f0e600df4928e682d502cc313375f1b8d3d5e93f185cced6a2615e59",
+      "dhash": "50011007060c4c0b10727218981704258243b3b4ffa0301b32927330130f0ef6",
+      "id": "2026-12-26-01/01",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-06"
+      ],
+      "reason": "poster-00.pdf 第 2 页。静默轨道。珊瑚紫云间的星环斜跨两边，人的头部落在亮带，白题压在暗坡。先给轮廓找亮底。",
+      "file": "2026-12-26-01/originals/01.png"
+    },
+    {
+      "name": "00-p04.png",
+      "width": 1024,
+      "height": 1792,
+      "sha256": "d4701b4ad703e442b2d408102410bee15caa257d64160427bffbf4a5ba8a95be",
+      "dhash": "0c02004277120e037b803f0d164b9a43fb101f62097cb2cf74d3f4c91b2408f2",
+      "id": "2026-12-26-01/02",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-06"
+      ],
+      "reason": "poster-00.pdf 第 4 页。最后一簇火。橙黄圆日被山脊切去一角，牵手者站在近坡。用两层斜坡隔开太阳、手势和标题。",
+      "file": "2026-12-26-01/originals/02.png"
+    },
+    {
+      "name": "00-p06.png",
+      "width": 1024,
+      "height": 1792,
+      "sha256": "cbba62bdf58d85723b672d24fbef10ec02bb26352bf5a1fb030553b81404bccd",
+      "dhash": "041104c910d941b74667033625e116e2d8831a532dc72fe1cae2d4e06fe17816",
+      "id": "2026-12-26-01/03",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-06"
+      ],
+      "reason": "poster-00.pdf 第 6 页。寄往天空。从左下伸手处往右上递减信封，暖色云带托起小白形。标题让开亮河道。",
+      "file": "2026-12-26-01/originals/03.png"
+    },
+    {
+      "name": "00-p08.png",
+      "width": 1024,
+      "height": 1792,
+      "sha256": "7b0e9d0f248a5829ca3d6994bfce7e9b224cf2fb7ec9235185aafc32ab29c171",
+      "dhash": "c03300e2039307310c142e1c1606c08fc00cc2124dc94eedd86d8b4000bb0f37",
+      "id": "2026-12-26-01/04",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-06"
+      ],
+      "reason": "poster-00.pdf 第 8 页。云帆。蓝紫云帆尖端逼近上边，右下人面向左，左下大字平衡。避免人物与帆尖上下重合。",
+      "file": "2026-12-26-01/originals/04.png"
+    },
+    {
+      "name": "00-p10.png",
+      "width": 1024,
+      "height": 1792,
+      "sha256": "e3ef5292f56d47b34bcce2ee7f77f3c7acd9d65553e5585be3b4b885c5452ebe",
+      "dhash": "32194900f80cf200f601f80d69092040782d7c48780b3804cb37d22303ed1cf6",
+      "id": "2026-12-26-01/05",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-06"
+      ],
+      "reason": "poster-00.pdf 第 10 页。潮汐之书。月在左上，人坐右下，银色浪纹横过两者之间。把白字移到深色沙滩，避开高光。",
+      "file": "2026-12-26-01/originals/05.png"
+    },
+    {
+      "name": "00-p12.png",
+      "width": 1024,
+      "height": 1792,
+      "sha256": "c7d41ade3e7fe379d63463ae12129efa76054408e51d66f65e7b65cc7a117fbf",
+      "dhash": "420860110097089f28591fe02d6116804fc31ac0056d5c8d1c833a530dad39b2",
+      "id": "2026-12-26-01/06",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-06"
+      ],
+      "reason": "poster-00.pdf 第 12 页。夜航。月、反光、纸船、题名纵向错开，深蓝海面让浅船显形。无需再加一颗巨大星球。",
+      "file": "2026-12-26-01/originals/06.png"
+    },
+    {
+      "name": "01-p01.png",
+      "width": 1080,
+      "height": 1440,
+      "sha256": "227296151a28babb09e88e34d1b0c7e4fb915a575e46b10e041defa44fc1638d",
+      "dhash": "6b694b6d0b65796d186d3a6330b210d42c7432346b494da11ccf3e8b1b0b19c7",
+      "id": "2026-12-26-01/07",
+      "source": "attachment",
+      "role": "总览拼图",
+      "styles": [
+        "PS-07",
+        "PS-10"
+      ],
+      "reason": "poster-01.pdf 第 1 页。按行对应页码 2、10、9 / 8、7、6 / 5、4、3。只关联本批入库单幅的编号，其他格见学习档案 002。",
+      "file": "2026-12-26-01/originals/07.png"
+    },
+    {
+      "name": "01-p02.png",
+      "width": 800,
+      "height": 1131,
+      "sha256": "39f8bb1fe176acbe09523e29a2da8fb8dfae937a27421497c8343a3fffa21ccc",
+      "dhash": "293362135a534a914c5152925334335909d909b5a912964a1a6c726e20cc30f0",
+      "id": "2026-12-26-01/08",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-07"
+      ],
+      "reason": "poster-01.pdf 第 2 页。美酒佳肴。姜黄底上右侧大题，左侧日期数字单列，下半画卷。先排日期，再让人物沿下缘铺开。",
+      "file": "2026-12-26-01/originals/08.png"
+    },
+    {
+      "name": "01-p03.png",
+      "width": 1080,
+      "height": 1528,
+      "sha256": "5519e7727bee022b139ca33bf4aedb8ff687373f19e412d09bce01a2c9305276",
+      "dhash": "e0996627d986c1b08ac2f3e0c647837cb25f976192329b3a99289836e074686c",
+      "id": "2026-12-26-01/09",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-07"
+      ],
+      "reason": "poster-01.pdf 第 3 页。上杉氏与马。金色屏风斜切深色底，下部左题与日期、右侧会务。只让图界倾斜，细则保留横向基线。",
+      "file": "2026-12-26-01/originals/09.png"
+    },
+    {
+      "name": "01-p05.png",
+      "width": 1080,
+      "height": 1528,
+      "sha256": "63e1fc5181f80407672ce511937718fb3b12a05652dc6ac7cbb2881a36b91ecd",
+      "dhash": "9a668c9a9716970693169336b16e90e79876229e633173332c922c3958ef098b",
+      "id": "2026-12-26-01/10",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-07"
+      ],
+      "reason": "poster-01.pdf 第 5 页。春日漆器。红青分背景，中轴黑色实物，两侧金色竖题。展期独立压在左下浅面，细则入底栏。",
+      "file": "2026-12-26-01/originals/10.png"
+    },
+    {
+      "name": "01-p06.png",
+      "width": 1080,
+      "height": 1526,
+      "sha256": "b502b6d0fd843321725634f9908707f428fd57fc5c542ceebe747b15f38e3493",
+      "dhash": "806084588c8ca00e9a9694b6b69293ca8a92865286d286e2a23a80da90589032",
+      "id": "2026-12-26-01/11",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-07"
+      ],
+      "reason": "poster-01.pdf 第 6 页。漫画原画展。细红框内上题、中部群像、下半会务。人物共享站立线，日期单独放大。",
+      "file": "2026-12-26-01/originals/11.png"
+    },
+    {
+      "name": "01-p08.png",
+      "width": 848,
+      "height": 1200,
+      "sha256": "c50b06df12d799e7d30cabda91bca2e3694c4e133598564f924294aee175c800",
+      "dhash": "44dc249b3151696190e640b54436642f999805d4e475b5b1999bc99125252f33",
+      "id": "2026-12-26-01/12",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-07"
+      ],
+      "reason": "poster-01.pdf 第 8 页。法华经绘卷。双色弧题围住小图，展期和细则并排，下半为画卷。用中间信息带分开两处图像。",
+      "file": "2026-12-26-01/originals/12.png"
+    },
+    {
+      "name": "01-p10.png",
+      "width": 724,
+      "height": 1024,
+      "sha256": "9ded146cfd65f2911824194b695639d7d1cda212c5668b0db209cd3ecf37b6e0",
+      "dhash": "9b139913d913e931a9136913d91b2d9b2f865f812ccf2866086760c767877a17",
+      "id": "2026-12-26-01/13",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-10"
+      ],
+      "reason": "poster-01.pdf 第 10 页。能登藏品展。黄青色柱纵贯版面，左侧长画、右侧散置器物。让高物顺柱，圆物成组对齐。",
+      "file": "2026-12-26-01/originals/13.png"
+    },
+    {
+      "name": "02-p01.png",
+      "width": 1080,
+      "height": 1440,
+      "sha256": "7bd35482280914ebcc07e8f631a104d6cb3cf73f061330f9c2ff4176e0c3566d",
+      "dhash": "00fb00ff51ef08cd4a3d333172f16bf843cc4d8e6dc36f490d4d2e494fc94ccd",
+      "id": "2026-12-26-01/14",
+      "source": "attachment",
+      "role": "总览拼图",
+      "styles": [
+        "PS-06",
+        "PS-09"
+      ],
+      "reason": "poster-02.pdf 第 1 页。按行对应页码 4、6、10 / 3、9、7 / 8、5、2。只关联本批入库单幅的编号，其他格见学习档案 002。",
+      "file": "2026-12-26-01/originals/14.png"
+    },
+    {
+      "name": "02-p02.png",
+      "width": 1080,
+      "height": 1620,
+      "sha256": "596a4a70aca6c86e40d8d128f3ba6dff1ddbc56c9bb565b6382fb45551588261",
+      "dhash": "c240212038835a472d0faf3a3c43300111095f213e31b23317e4fa40e602c932",
+      "id": "2026-12-26-01/15",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-09"
+      ],
+      "reason": "poster-02.pdf 第 2 页。苍鹭与少年。青色天空托白色衬线题，鸟、门与下方背影构成三角。先给片名留天空，再定飞鸟高度。",
+      "file": "2026-12-26-01/originals/15.png"
+    },
+    {
+      "name": "02-p03.png",
+      "width": 690,
+      "height": 1039,
+      "sha256": "56f532798ab385949a30435d2efaec54fe6f42eecda5afa4cdf4dcafbae8c1c7",
+      "dhash": "04c008e400f824d40b2f8b8f8bc6092c564c42367898f9207c62716013230ccd",
+      "id": "2026-12-26-01/16",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-09"
+      ],
+      "reason": "poster-02.pdf 第 3 页。狗阵。青灰远山下沉，黑色大题与底部人犬相呼应。山脊避开笔画，日期贴近人物脚下。",
+      "file": "2026-12-26-01/originals/16.png"
+    },
+    {
+      "name": "02-p04.png",
+      "width": 690,
+      "height": 986,
+      "sha256": "2109bd14ee9b9f5b9a6d8b08bdf435d479461a30afd6006e7123d6dc596a428b",
+      "dhash": "50103847272711a72cc561803e242c000400fc00f02c244d2e09201331201964",
+      "id": "2026-12-26-01/17",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-09"
+      ],
+      "reason": "poster-02.pdf 第 4 页。不期而遇的夏天。粉紫天空右上绿题，左侧小列收公映信息，草坡上两人相隔。留出奔跑前方和彼此距离。",
+      "file": "2026-12-26-01/originals/17.png"
+    },
+    {
+      "name": "02-p06.png",
+      "width": 690,
+      "height": 1140,
+      "sha256": "2bf76eeebd368715c011b08a67835ca88fb227314034057842f491d4a2b7874a",
+      "dhash": "d2b080aac03770e104c5039b25ba465b839ca2e4f0d2fcc078610e480fc80144",
+      "id": "2026-12-26-01/18",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-06"
+      ],
+      "reason": "poster-02.pdf 第 6 页。深海。蓝色浪弧围着下方小人，亮水勾出轮廓，深色船身承接白题。用光暗围合替代地平线。",
+      "file": "2026-12-26-01/originals/18.png"
+    },
+    {
+      "name": "02-p07.png",
+      "width": 690,
+      "height": 1005,
+      "sha256": "0b723f53cf04845e13f8e9d4175ae718bae75f6f6cea3c8c8bf858db841b9e48",
+      "dhash": "b46ca40ce10e618c322638124402f8002c040e8287c003c185f8807cb52cb419",
+      "id": "2026-12-26-01/19",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-06"
+      ],
+      "reason": "poster-02.pdf 第 7 页。云边有个小卖部。巨云从右下车辆升起，右侧蓝色狭缝容纳竖题，左侧白云容纳深字。景与车要接得上。",
+      "file": "2026-12-26-01/originals/19.png"
+    },
+    {
+      "name": "02-p09.png",
+      "width": 690,
+      "height": 966,
+      "sha256": "2667edbfaf84341c0f42bb04ca51179b79a58955519013fdc548c34cd9c99d7b",
+      "dhash": "9785b6fddafcdc5cf47cd52cfafce96c87c14b7c9e10ac82c8c0cae0dadccccc",
+      "id": "2026-12-26-01/20",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-06"
+      ],
+      "reason": "poster-02.pdf 第 9 页。陀螺女孩。小屋和人靠下，风筝线引向紫色天空，白色竖题在右上。线不能穿过标题。",
+      "file": "2026-12-26-01/originals/20.png"
+    },
+    {
+      "name": "02-p10.png",
+      "width": 690,
+      "height": 1035,
+      "sha256": "4c22ada5d4d5d890cc2b9d099cd1af150d9c0074c225556e6125886b876e28ce",
+      "dhash": "9098629058126138e2c078d879d8ffdcfd18ec8caf187700f938f4b8fb10fd00",
+      "id": "2026-12-26-01/21",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-09"
+      ],
+      "reason": "poster-02.pdf 第 10 页。溺于光影之中。天地近乎对半，右侧错落白题跨过地平线，左下两人、右上飞鸟隔空呼应。校对跨色区的笔画。",
+      "file": "2026-12-26-01/originals/21.png"
+    },
+    {
+      "name": "03-p05.png",
+      "width": 736,
+      "height": 981,
+      "sha256": "8bdc6e51491ef19f37f9641be50888aaad00d6baf243534b9ca8e30ee8d7d166",
+      "dhash": "00b012b00c253ce714c698c6493118c698c62ccb30ce8d202d401300071b2011",
+      "id": "2026-12-26-01/22",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-10"
+      ],
+      "reason": "poster-03.pdf 第 5 页。秋季物候。淡褐标本两排三列，小圆签就近对应，底部偏左短题。统一物件的视觉重量，保留疏密差。",
+      "file": "2026-12-26-01/originals/22.png"
+    },
+    {
+      "name": "03-p07.png",
+      "width": 736,
+      "height": 1104,
+      "sha256": "f083165df6a225da7676f815675ed6376a179d39cd3f62844a8650c253a700ef",
+      "dhash": "06933693364d260d34cd34c73651346d3466080d18c504c716e626e507510093",
+      "id": "2026-12-26-01/23",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-10"
+      ],
+      "reason": "poster-03.pdf 第 7 页。历久弥新 · 群像。左竖题、顶横题、底部日期固定，米白纸上多件实物错落。先定标题栏，再摆九件器物。",
+      "file": "2026-12-26-01/originals/23.png"
+    },
+    {
+      "name": "03-p08.png",
+      "width": 736,
+      "height": 1104,
+      "sha256": "b3872ca9e09db22e09e74cec9206d566232a4c65f475456a73f2a019dd291362",
+      "dhash": "0693369330012079334d364534573c433c420843004126411641264106b10093",
+      "id": "2026-12-26-01/24",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-10"
+      ],
+      "reason": "poster-03.pdf 第 8 页。历久弥新 · 宽器。同栏位换成单件弧形骨架，横向撑开图场。留住负形，弧顶与顶题有间隙。",
+      "file": "2026-12-26-01/originals/24.png"
+    },
+    {
+      "name": "03-p09.png",
+      "width": 736,
+      "height": 1104,
+      "sha256": "b1f31314d0b2064d3dd06b1e4dd1ebc791211c4eea44aa4fa47cc4cfe8a8d7b6",
+      "dhash": "06933693300120993099309930993099349a0099009926991699261906f10093",
+      "id": "2026-12-26-01/25",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-10"
+      ],
+      "reason": "poster-03.pdf 第 9 页。历久弥新 · 长器。窄长实物竖立，左右大幅留空。按高度和重心定尺寸，不强行放到与宽器等宽。",
+      "file": "2026-12-26-01/originals/25.png"
+    },
+    {
+      "name": "04-p01.png",
+      "width": 1080,
+      "height": 1443,
+      "sha256": "f646e2f0859462e17bd297644d7d28e41d1b1363f529f2edfc88bfbe8caf158a",
+      "dhash": "c75293529312a4d4b698969ab23ca614a2b2b0bc9036969292929216931ca692",
+      "id": "2026-12-26-01/26",
+      "source": "attachment",
+      "role": "总览拼图",
+      "styles": [
+        "PS-08"
+      ],
+      "reason": "poster-04.pdf 第 1 页。按行对应页码 2、10、9 / 8、7、6 / 5、4、3。只关联本批入库单幅的编号，其他格见学习档案 002。",
+      "file": "2026-12-26-01/originals/26.png"
+    },
+    {
+      "name": "04-p02.png",
+      "width": 1080,
+      "height": 1443,
+      "sha256": "5d484442f7ef2d700fb3e9c70a580f20ccfe068df34306bb75cae48d984458b6",
+      "dhash": "842a833eb33ebe1ee52ef06efe7ef398bbb0db909310c7d0f3d2b4c2cf38c32c",
+      "id": "2026-12-26-01/27",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-08"
+      ],
+      "reason": "poster-04.pdf 第 2 页。Stay on Track。棕橙跑者横移，中央三行白题和跑道框稳定，四角放时间地点。模糊限于影像。",
+      "file": "2026-12-26-01/originals/27.png"
+    },
+    {
+      "name": "04-p03.png",
+      "width": 1080,
+      "height": 1443,
+      "sha256": "57ad364cb4eb8a041532fc834783605150f1b866400bc458f231101a498f7005",
+      "dhash": "80028102800e810e86469876b9f688e69e689f9ceb3096688712c002b122b912",
+      "id": "2026-12-26-01/28",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-08"
+      ],
+      "reason": "poster-04.pdf 第 3 页。Motion。灰绿色颗粒衬侧身球员，脸与拍框之间有动向，横题压在躯干高度。先保护脸和击球点。",
+      "file": "2026-12-26-01/originals/28.png"
+    },
+    {
+      "name": "04-p06.png",
+      "width": 1080,
+      "height": 1443,
+      "sha256": "a9021defbc5696e29cd3a59676f22f361f5697d8641ced4986a465e682237f23",
+      "dhash": "a760de68de3adbc4d3b6d998accce0ccd03cd232d1b0912c83468e62ec50e068",
+      "id": "2026-12-26-01/29",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-08"
+      ],
+      "reason": "poster-04.pdf 第 6 页。Run with us。白色巨字在后，跑者破字而出，后腿颗粒散开。起止点放右，时间在左。遮挡后须还能读出全词。",
+      "file": "2026-12-26-01/originals/29.png"
+    },
+    {
+      "name": "04-p07.png",
+      "width": 1080,
+      "height": 1443,
+      "sha256": "06173af2a436e9d19aa9c8ef3e41cee52937c5a08514cb39e4894acdc8cdeeff",
+      "dhash": "80008002b000a010ec00fa40b440b4a09cc0bcc0c148c298a088c004c0808864",
+      "id": "2026-12-26-01/30",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-08"
+      ],
+      "reason": "poster-04.pdf 第 7 页。Morning Walk。深蓝剪影横移，中部清晰亮题，底部左右分别放清单和时间。留出独立扫码角，底稿不带码。",
+      "file": "2026-12-26-01/originals/30.png"
+    },
+    {
+      "name": "04-p09.png",
+      "width": 1080,
+      "height": 1443,
+      "sha256": "650931fe58aed195d1b4c20a6624b242b9f8fa8b8a8ed615de7c95d395f466f1",
+      "dhash": "fc02d018d0f8adf69a28bc0ad1bec4bcbbccbb4299c0da82e340c920c690b364",
+      "id": "2026-12-26-01/31",
+      "source": "attachment",
+      "role": "单幅海报",
+      "styles": [
+        "PS-08"
+      ],
+      "reason": "poster-04.pdf 第 9 页。黄昏冲刺。夕阳下冲刺者在前，白题在后，头和手臂切入字间。移动换行点，优先保全关键词。",
+      "file": "2026-12-26-01/originals/31.png"
+    }
+  ]
+}

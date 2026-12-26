@@ -1,0 +1,84 @@
+main { max-width:1200px; margin:auto }
+p,figure { margin:0 }
+p { font-size:16px; line-height:1.9; color:#525351; text-wrap:pretty }
+h1 { font-size:clamp(68px,7vw,102px); letter-spacing:-.055em; line-height:1.07 }
+h1 i { font-family:Baskerville,Georgia,serif; font-weight:400; color:var(--accent); margin:0 .09em 0 .12em }
+h2 { font-size:clamp(27px,2.5vw,38px) }
+h3 { margin:0 0 10px; font-weight:550; font-size:19px }
+.portrait,.story { display:grid; grid-template-columns:1fr 1fr; align-items:center }
+.portrait { padding:clamp(56px,6vw,100px) 0 }
+.bio { padding-left:4% }
+.kicker { display:flex; align-items:center; gap:14px; letter-spacing:.13em; font-weight:550; font-size:14px; color:var(--accent); margin-bottom:28px }
+.kicker::before { content:""; width:36px; height:1px; background:currentColor }
+.lead { margin:27px 0 26px; font-size:clamp(17px,1.35vw,19px); max-width:24em }
+.follow { width:fit-content; padding:8px 0; border-bottom:1px solid; font-weight:500 }
+.follow:hover,footer a:hover { color:var(--accent) }
+.prints { position:relative; display:grid; place-items:center; padding:6% 0 }
+.sheet { width:54%; box-shadow:0 1px 2px #0001,0 9px 23px #291b121a,0 25px 55px #291b120a }
+.prints > img { position:absolute; transform-origin:50% 84% }
+.mountain { transform:translate(-17%,2%) rotate(-13deg) }
+.tide { transform:translate(19%,1%) rotate(15deg) }
+figure { position:relative; width:54%; background:white; padding:2.4% 2.4% 0; transform:rotate(2deg) }
+figure img { width:100%; height:auto; display:block }
+figcaption { color:var(--accent); font:normal clamp(32px,3.8vw,58px)/1.45 "Snell Roundhand","Brush Script MT",cursive; transform:rotate(-6deg); text-align:center; padding-bottom:.12em }
+.spread-row { display:grid; grid-template-columns:26% 1fr; padding:clamp(40px,4.6vw,74px) 2%; border-top:1px solid var(--line) }
+.history,.accounts { display:grid; gap:24px }
+.history { grid-template-columns:1.2fr .75fr 1fr }
+strong { font-size:clamp(21px,1.9vw,29px); font-weight:550; letter-spacing:-.03em; display:block; margin-bottom:5px }
+.history div:first-child strong { color:var(--accent) }
+.practice { display:grid; gap:28px }
+.practice > div { display:grid; grid-template-columns:41% 1fr; align-items:baseline }
+.practice h3 { font-size:clamp(18px,1.55vw,23px) }
+.story { padding:5% 6%; gap:7%; background:#f4f2eb; margin:0 0 clamp(48px,6vw,94px); grid-template-columns:1.1fr 1fr }
+.story h2 { margin-bottom:22px; font-size:clamp(32px,3.1vw,49px); line-height:1.3 }
+.story p+p { margin-top:12px }
+.story .kicker { margin-bottom:15px }
+.frames { display:flex; justify-content:center; padding:8% 0 }
+.frames img { width:50%; min-width:0; height:auto; object-fit:contain; box-shadow:0 2px 3px #3a311520,0 10px 23px #3a31151a }
+.frames img:first-child { transform:translate(3%,-8%) rotate(-6deg) }
+.frames img+img { transform:translate(-3%,8%) rotate(6deg) }
+#wechat { padding-bottom:0 }
+#wechat h2+p { font-size:14px; margin-top:17px }
+.accounts { grid-template-columns:1fr 1fr; gap:26px clamp(26px,4vw,60px) }
+.account h3 { display:flex; gap:9px; align-items:center; color:var(--accent); font-size:15px }
+.account strong { user-select:all }
+.copy-row { grid-column:1/-1; display:flex; flex-wrap:wrap; gap:15px; align-items:center; font-size:14px }
+#copy { background:var(--ink); color:white; padding:13px 24px }
+#copy:hover { background:var(--accent) }
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .prints > img { transition:transform .4s ease }
+  .prints:hover .mountain { transform:translate(-23%,2%) rotate(-16deg) }
+  .prints:hover .tide { transform:translate(24%,1%) rotate(18deg) }
+}
+@media (max-width:1000px) {
+  .bio { padding:0 }
+  .lead { margin-right:5% }
+  .spread-row { grid-template-columns:25% 1fr; padding-inline:0 }
+  .history { gap:12px }
+  .story { padding:42px 5%; grid-template-columns:1fr 1.1fr }
+  .practice > div { display:block }
+}
+@media (max-width:760px) {
+  .portrait,.spread-row,.story { grid-template-columns:1fr; gap:30px }
+  .portrait { padding:38px 0 48px }
+  .bio { padding-left:2% }
+  .kicker { margin-bottom:15px }
+  h1 { font-size:clamp(53px,13.4vw,80px) }
+  .lead { margin:20px 0 14px; font-size:16px }
+  .prints { width:min(92%,390px); justify-self:center; padding:6% 0 }
+  figcaption { font-size:clamp(25px,7.8vw,35px) }
+  p { font-size:15px }
+  .story { padding:38px 7%; gap:35px }
+  .frames { width:min(100%,420px); justify-self:center }
+  .practice { gap:22px }
+  h3 { margin-bottom:5px }
+  #wechat br { display:none }
+  #wechat h2+p { margin-top:10px }
+}
+@media (max-width:560px) {
+  .history,.accounts { grid-template-columns:1fr; gap:22px }
+  .history div { display:flex; align-items:baseline; justify-content:space-between; gap:8px }
+  .history strong { font-size:19px; margin:0 }
+  .history p { font-size:14px }
+  .frames { margin-top:8px }
+}

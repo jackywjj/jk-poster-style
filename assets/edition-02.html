@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>第二辑 · 场景、动势与陈列</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#aaa;font:32px/1.38 "Helvetica Neue","PingFang SC",sans-serif}
+article{position:relative;overflow:hidden;width:1086px;height:1448px;background:#f6f3e9;isolation:isolate;margin:0 auto 24px}
+article>*{position:absolute}
+h1,h2,h3,p{margin:0}
+.serif,h1{font-family:"Songti SC",STSong,serif}
+.latin{font-family:"Baskerville","Times New Roman",serif}
+.line{display:flex;align-items:center;justify-content:space-between}
+.vertical{writing-mode:vertical-rl}
+.river{--red:#a7321f;background:#f2d59a;color:#2a231b}
+.river img{inset:auto 0 0;width:100%;height:714px;object-fit:cover;object-position:center}
+.river header{inset:34px 48px auto;border-bottom:2px solid #332719;padding:0 0 18px;letter-spacing:2px;font-size:26px;font-weight:600}
+.river header em{font-size:30px;letter-spacing:1px;font-weight:400}
+.river .date{top:132px;left:48px;font-size:107px;line-height:.97;font-weight:500;font-variant-numeric:lining-nums;letter-spacing:-5px}
+.river .date span{display:block;font:600 32px/1.1 "Helvetica Neue";letter-spacing:1px;color:var(--red);margin-bottom:12px}
+.river .date i{display:block;width:2px;height:72px;margin:6px auto 7px 34px;background:var(--red);position:relative}
+.river .date i:after{content:'';position:absolute;bottom:0;left:-4px;width:10px;height:10px;background:var(--red);border-radius:50%}
+.river h1{top:92px;right:105px;font-weight:900;font-size:300px;line-height:1.08;letter-spacing:-4px;transform-origin:top right;transform:scaleY(1.12)}
+.river .sub{top:149px;right:35px;font-size:29px;font-weight:700;letter-spacing:9px;color:var(--red)}
+.river .eng{top:446px;right:50px;font-size:55px;letter-spacing:5px;font-style:italic}
+.river footer{top:554px;left:48px;right:48px;border-top:2px solid #332719;padding-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:34px;font-size:23px;line-height:1.56}
+.river h3{font-size:31px;margin-bottom:6px;letter-spacing:1px}
+.river footer div+div{padding-left:32px;border-left:1px solid #856642}
+.lamp{color:#fff5d7;background:#f6efdc;--ink:#113733}
+.lamp:before{content:"";position:absolute;inset:0 0 auto;height:1135px;background:url("edition-02/ps-07-b.png") 50% 50% / 100% 100%}
+.lamp img{top:0;left:117px;width:852px;height:1135px;object-fit:cover;mask-image:linear-gradient(to right,transparent,#000 2%, #000 98%, transparent)}
+.lamp header{top:36px;left:42px;right:42px;font-size:26px;font-weight:600;letter-spacing:2px}
+.lamp h1{top:203px;left:39px;right:39px;display:flex;justify-content:space-between;line-height:1;font-size:143px;font-weight:900;letter-spacing:41px}
+.lamp .band{top:1033px;left:44px;right:46px;font-size:26px;letter-spacing:2px;font-weight:600}
+.lamp footer{inset:1135px 0 0;padding:18px 48px 28px;color:var(--ink);background:#f7efdc}
+.lamp .time{line-height:1.15;letter-spacing:-4px;font-size:103px;font-weight:500}
+.lamp .time em{font-size:46px;font-style:normal;letter-spacing:-1px}
+.lamp .fine{border-top:2px solid var(--ink);margin-top:12px;padding-top:18px;font-size:23px;line-height:1.55}
+.lamp h3{font-size:32px;margin-bottom:4px}
+.lamp .fine section:last-child{text-align:right}
+.atlas{background:#f6f3e9;color:#282722;--hot:#c24420;--soft:#686053}
+.atlas header{inset:39px 51px auto;font-size:26px;letter-spacing:1px;border-bottom:2px solid;padding-bottom:23px}
+.atlas .series{font-weight:600}
+.atlas .series:before{content:'';display:inline-block;background:var(--hot);width:20px;height:20px;margin-right:15px;border-radius:50%}
+.atlas .no{color:var(--hot);font-family:Baskerville,serif;font-style:italic;font-size:40px;line-height:1}
+.atlas h1{top:180px;left:40px;font-weight:800;font-size:131px;line-height:1.1;letter-spacing:16px}
+.atlas .zh{font-size:25px;left:210px;top:188px;letter-spacing:9px;color:var(--hot);font-weight:600}
+.atlas h2{top:177px;right:54px;font-family:Baskerville,serif;font-size:67px;line-height:1.15;font-weight:400;letter-spacing:-2px;font-style:italic}
+.atlas .photo{left:259px;top:283px;width:789px;height:805px;object-fit:contain;mix-blend-mode:multiply}
+.atlas .cap{bottom:304px;left:275px;right:55px;color:var(--soft);font-size:23px;letter-spacing:1px;line-height:1.6}
+.atlas .kind{bottom:305px;left:55px;color:var(--hot);font-size:25px;letter-spacing:2px;font-weight:500}
+.atlas footer{left:53px;right:53px;bottom:46px;border-top:2px solid;padding-top:28px}
+.atlas .when{font-size:75px;line-height:1.1;letter-spacing:-.02em;font-variant-numeric:lining-nums}
+.atlas .when span{color:var(--hot);padding:0 7px}
+.atlas .place{font-size:32px;font-weight:600}
+.atlas .lower{margin-top:47px;letter-spacing:1px;font-size:24px}
+</style>
+<article id="ps-06-a">
+<img src="edition-02/ps-06-a.png" alt="">
+</article>
+<article id="ps-06-b">
+<img src="edition-02/ps-06-b.png" alt="">
+</article>
+<article class="river" id="ps-07-a">
+<img src="edition-02/ps-07-a.png" alt="">
+<header class="line"><span>山川美术馆　 特别展</span><em class="latin">Shanchuan Museum of Art</em></header>
+<div class="date latin"><span>2027</span>04.03<i></i>06.20</div>
+<h1>沿河</h1>
+<p class="vertical sub serif">江南水乡图卷展</p>
+<p class="eng latin">Along the River</p>
+<footer>
+<div><h3>一层　东展厅</h3>开放时间　09:30 — 17:30<br>每周一闭馆，17:00 停止入场</div>
+<div><h3>周末画卷导览</h3>每周六、周日　10:30 ／ 14:30<br>凭当日展票在展厅入口集合</div>
+</footer>
+</article>
+<article class="lamp" id="ps-07-b">
+<img src="edition-02/ps-07-b.png" alt="">
+<header class="line"><span>A CENTURY OF LIGHT</span><span>1927 — 2027</span></header>
+<h1><span class="vertical">灯具</span><span class="vertical">百年</span></h1>
+<div class="line band"><span>工业设计收藏展</span><span>DESIGN COLLECTION</span></div>
+<footer>
+<div class="line time"><span>08.07 — 10.24</span><em>2027</em></div>
+<div class="line fine"><section><h3>城市设计馆　二层</h3>开放时间　10:00 — 18:00<br>周一闭馆，现场购票</section><section><h3>夜场开放</h3>周五延长至 21:00<br>闭馆前半小时停止入场</section></div>
+</footer>
+</article>
+<article id="ps-08-a">
+<img src="edition-02/ps-08-a.png" alt="">
+</article>
+<article id="ps-08-b">
+<img src="edition-02/ps-08-b.png" alt="">
+</article>
+<article id="ps-09-a">
+<img src="edition-02/ps-09-a.png" alt="">
+</article>
+<article id="ps-09-b">
+<img src="edition-02/ps-09-b.png" alt="">
+</article>
+<article class="atlas" id="ps-10-a">
+<header class="line"><span class="series">物的日常　 OBJECT INDEX</span><span class="no">Nº 01</span></header>
+<h1 class="vertical">桌上的木工</h1>
+<p class="vertical zh">手工具收藏展</p>
+<h2>Woodworking Tools</h2>
+<img class="photo" src="edition-02/ps-10-a.png" alt="">
+<div class="kind">图录　01</div>
+<div class="cap line"><span>木工工具六件</span><span>木、钢、铸铁</span></div>
+<footer>
+<div class="line"><span class="when latin">03.06 <span>—</span> 04.18</span><span class="place">日用美术馆　南厅</span></div>
+<div class="lower line"><span>2027　春季藏品展</span><span>10:00 — 18:00　周一闭馆</span></div>
+</footer>
+</article>
+<article class="atlas" id="ps-10-b">
+<header class="line"><span class="series">物的日常　 OBJECT INDEX</span><span class="no">Nº 02</span></header>
+<h1 class="vertical">一把椅子</h1>
+<p class="vertical zh">现代家具设计展</p>
+<h2>A Single Chair</h2>
+<img class="photo" src="edition-02/ps-10-b.png" alt="">
+<div class="kind">图录　02</div>
+<div class="cap line"><span>曲木休闲椅</span><span>胡桃木、胶合板、漆</span></div>
+<footer>
+<div class="line"><span class="when latin">09.11 <span>—</span> 10.31</span><span class="place">日用美术馆　北厅</span></div>
+<div class="lower line"><span>2027　秋季藏品展</span><span>10:00 — 18:00　周一闭馆</span></div>
+</footer>
+</article>
+</html>

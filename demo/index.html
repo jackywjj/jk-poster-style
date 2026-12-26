@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>杰克的海报风格库 · JK Poster Style</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display:none">
+    <symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="open" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></symbol>
+  </svg>
+  <header>
+    <div class="brand">
+      <svg width="37" height="34" viewBox="0 0 37 34" fill="currentColor" aria-hidden="true"><path d="M1 7 20 1l8 25-19 6Z"/><path d="m8 4 20-2 3 27-20 2Z" stroke="white" stroke-width="1.7"/><path d="m16 1 20 4-5 27-20-4Z" fill="var(--accent)" stroke="white" stroke-width="1.7"/></svg>
+      JK Poster Style
+    </div>
+    <div class="links">
+      <button id="help" class="with-icon">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 2 4v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2v15"/></svg>使用指南
+      </button>
+      <a href="about.html" class="with-icon"><img src="jacky-avatar.png" width="26" height="26" alt="">关于我</a>
+    </div>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>杰克的海报风格库<span aria-hidden="true">Gallery</span></h1>
+      <div class="count" id="total"></div>
+    </div>
+    <div class="toolbar">
+      <nav id="filters" aria-label="筛选风格"></nav>
+      <div class="sizes" role="group" aria-label="布局">
+        <button aria-pressed="true" title="紧凑排列" aria-label="紧凑排列">
+          <svg width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M0 0h5v5H0zM7 0h5v5H7zM14 0h5v5h-5zM0 7h5v5H0zM7 7h5v5H7zM14 7h5v5h-5zM0 14h5v5H0zM7 14h5v5H7zM14 14h5v5h-5z" transform="scale(.94)"/></svg>
+        </button>
+        <button aria-pressed="false" title="大图排列" aria-label="大图排列">
+          <svg width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M0 0h8v8H0zM10 0h8v8h-8zM0 10h8v8H0zM10 10h8v8h-8z"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="grid" aria-live="polite"></div>
+    <noscript>请开启 JavaScript 查看海报画廊，或直接打开本目录的 posters 文件夹。</noscript>
+    <template id="card">
+      <button class="card">
+        <span class="mount"><img alt=""></span>
+        <span class="label"><strong></strong><svg class="icon" aria-hidden="true"><use href="#open"/></svg></span>
+        <span class="meta"></span>
+      </button>
+    </template>
+  </main>
+  <footer>JK Poster Style<span>原创样张中的活动与场地均为设计示例</span></footer>
+  <dialog id="viewer" aria-labelledby="title">
+    <button class="close" aria-label="关闭"><svg class="icon"><use href="#x"/></svg></button>
+    <div class="spread">
+      <div class="print"><img id="full" alt=""></div>
+      <div class="notes">
+        <div class="pager">
+          <button id="prev" aria-label="上一张"><svg class="icon" style="transform:rotate(180deg)"><use href="#arrow"/></svg></button>
+          <span id="position"></span>
+          <button id="next" aria-label="下一张"><svg class="icon"><use href="#arrow"/></svg></button>
+        </div>
+        <div aria-live="polite">
+          <div id="number"></div>
+          <h2 id="title"></h2>
+          <p id="idea"></p>
+          <h3 id="method"></h3>
+          <p id="note"></p>
+          <h3>适合场景</h3>
+          <p id="uses"></p>
+        </div>
+        <a class="with-icon" id="download" download><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v14m-6-6 6 6 6-6M3 15v6h18v-6"/></svg><span id="action">下载海报</span><span id="size"></span></a>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="manual" aria-labelledby="how">
+    <button class="close" aria-label="关闭"><svg class="icon"><use href="#x"/></svg></button>
+    <h2 id="how">使用指南</h2>
+    <a class="online" href="https://www.aifarmnote.com/jk-poster-style/" target="_blank" rel="noopener">打开线上展厅 ↗</a>
+    <h3>挑一张样稿</h3>
+    <p>按风格筛选，点开海报查看构图方法与高清图。用左右键比较同组作品，按 Esc 返回。</p>
+    <h3>用编号制作新海报</h3>
+    <p>在已加载技能的对话中，写明编号、主题、尺寸和必留文字。例如</p>
+    <blockquote>用 $jk-poster-style 的 PS-04，做一张 1080 × 1440 的「雨」诗会海报。9 月 18 日晚七点，松林书屋。主字居中，保留竖排诗句。</blockquote>
+    <h3>从参考图学习</h3>
+    <p>附上 PDF、图片或公开作品页，说「海报工作流」。技能会先查重、对照已有构图，把可复用的方法写回指南。新风格先用两张不同主题或布局的原创样稿验证。</p>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>留白 · 海报排版底稿</title>
+<style>
+* { box-sizing:border-box }
+body { margin:0; background:#aaa; color:#1d1c1a; font:26px/1.5 "Helvetica Neue","PingFang SC","Noto Sans CJK SC",sans-serif }
+article { position:relative; width:1080px; height:1440px; overflow:hidden; margin-bottom:20px; background:white }
+article > * { position:absolute; margin:0 }
+.song { font-family:"Songti SC","Noto Serif CJK SC","SimSun",serif }
+.roman { font-family:Baskerville,"Times New Roman",serif }
+.vertical { writing-mode:vertical-rl; letter-spacing:.28em }
+.center { width:100%; text-align:center }
+.grain::after { content:""; position:absolute; inset:0; background:url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' width='220' height='220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.79' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23g)' opacity='.65' d='M0 0h220v220H0z'/%3E%3C/svg%3E"); mix-blend-mode:multiply; opacity:.23 }
+.red { background:#f6f1ea; color:#991d15 }
+.red h1 { font-weight:500; font-size:146px; letter-spacing:.02em; transform:scaleX(.8); line-height:1.2 }
+.red .dates { font-size:33px; line-height:1.3; color:#563826; text-align:center }
+.dates span { font:18px/2 Baskerville,serif; letter-spacing:2px }
+.dates div+div { margin-top:58px }
+.dates div:before { content:""; display:block; width:12px; height:12px; margin:auto; border-radius:100%; background:currentColor }
+.dates div:after { content:""; display:block; margin:14px auto; height:32px; width:1px; background:currentColor }
+.red .caption { font-size:27px; letter-spacing:.23em }
+.red .ink { position:absolute; bottom:0; width:100%; height:600px }
+.film { background:#f8f6e9; color:#2d3027 }
+.film .still { overflow:hidden; width:372px; height:278px; box-shadow:0 0 0 10px #5646230b; position:relative }
+.still img { position:absolute; width:204%; height:204%; left:-1%; top:-1% }
+.still img.right { left:-103% }
+.still img.bottom { top:-103% }
+.film .thread { inset:0; width:100%; height:100%; fill:none; stroke:#6f6d5c; stroke-width:1; opacity:.76 }
+.film .frames { display:flex; gap:20px }
+.frames .still { width:248px; height:186px; box-shadow:none }
+.film .data { letter-spacing:.03em; font-size:22px }
+.corner { background:#efeae4; color:#141212 }
+.corner .mast { font-size:24px; letter-spacing:-.02em }
+.corner .stack { top:798px; left:85px }
+.stack h1 { font:700 139px/.83 "Helvetica Neue",Arial,sans-serif; letter-spacing:-.071em; margin:67px 0 0 }
+.stack span { font-size:22px; letter-spacing:.06em }
+.stack i { font:normal 156px/1 "Snell Roundhand","URW Chancery L",cursive; position:absolute; white-space:nowrap }
+.stack p { font-size:27px; letter-spacing:.09em; margin-top:108px }
+.glyph { font-weight:400; font-size:361px; line-height:1.2 }
+.blind { color:#161a24; font-weight:400 }
+</style>
+<body>
+<!-- PS-01 / Keep the central area unprinted. -->
+<article class="red grain" id="ps-01-a">
+  <h1 class="song" style="left:70px;top:55px;transform-origin:left">春山初醒</h1>
+  <p class="caption" style="top:261px;left:80px">春茶巡回品鉴会</p>
+  <p class="roman" style="top:332px;left:80px;font-size:25px;letter-spacing:3px">First Flush &nbsp; <i>of Spring</i></p>
+  <div class="dates song" style="right:85px;top:88px">
+    <div><span>03 / 18</span><br>杭州 · 南山</div>
+    <div><span>03 / 25</span><br>苏州 · 虎丘</div>
+    <div><span>04 / 01</span><br>上海 · 西岸</div>
+  </div>
+  <svg class="ink" viewBox="0 0 1080 600">
+    <defs>
+      <filter id="blur" x="-25%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="15"/></filter>
+      <linearGradient id="cinnabar" x2="0" y2="1"><stop stop-color="#a30703"/><stop offset=".35" stop-color="#b4120c"/><stop offset="1" stop-color="#d95842" stop-opacity=".14"/></linearGradient>
+    </defs>
+    <g filter="url(#blur)">
+      <path d="M-90 395Q120 400 226 359T520 361T810 411L750 668H-90Z" fill="#cc422a" opacity=".38"/>
+      <path d="M90 570Q210 536 296 463T469 388Q548 380 637 317T794 271T934 311T1140 343V643H95Z" fill="url(#cinnabar)"/>
+      <path d="M450 665Q640 565 772 548T1150 432V690" fill="#c1260b" opacity=".4"/>
+    </g>
+  </svg>
+  <div class="song" style="bottom:72px;left:73px;font-size:29px;letter-spacing:6px;color:#651315">山外茶集</div>
+</article>
+
+<article class="red grain" id="ps-01-b" style="background:#f7f2ec">
+  <h1 class="song" style="right:66px;top:75px;transform-origin:right">炉火正红</h1>
+  <p class="caption" style="right:81px;top:260px">冬日陶器展</p>
+  <p class="song" style="left:68px;top:93px;font-size:39px">十二月<br><span class="roman" style="font-size:29px">06 — 21</span></p>
+  <p class="vertical song" style="left:73px;top:316px;font-size:30px">景德镇　溪谷窑场</p>
+  <svg class="ink" viewBox="0 0 1080 600">
+    <defs>
+      <filter id="soft" x="-30%" y="-50%" width="170%" height="200%"><feGaussianBlur stdDeviation="12"/></filter>
+      <radialGradient id="clay" cx="35%" cy="30%" r="64%"><stop stop-color="#d94e2a"/><stop offset=".75" stop-color="#b61108"/><stop offset="1" stop-color="#841911"/></radialGradient>
+    </defs>
+    <g filter="url(#soft)">
+      <path fill="url(#clay)" d="M287 260Q300 335 268 353C203 407 -26 416 -116 614H1000C947 425 677 405 625 350Q604 329 620 260Z"/>
+      <ellipse cx="454" cy="260" rx="172" ry="24" fill="#800701"/>
+      <path d="M128 566Q292 444 406 471" stroke="#ffb987" stroke-width="54" fill="none" opacity=".18"/>
+    </g>
+  </svg>
+  <div class="roman" style="bottom:244px;right:77px;font-size:38px;text-align:right;line-height:1.05"><i>Objects</i><br>in Fire</div>
+</article>
+
+<!-- PS-02 / One scene and three frames from the same crossing. -->
+<article class="film grain" id="ps-02-a">
+  <div style="left:68px;top:81px">
+    <b>海岸放映室</b>　<i class="roman" style="font-size:30px">Seaside Cinema</i>
+    <p style="font-size:23px;line-height:1.7;margin-top:25px">离开小岛那年，我坐的是最后一班船。<br>很多年以后，汽笛响起，海面再次亮了起来。</p>
+  </div>
+  <div class="still" style="position:absolute;left:637px;top:412px"><img src="ferry.jpg" alt="日落中的一艘渡轮"></div>
+  <svg class="thread" viewBox="0 0 1080 1440"><path d="M-9 1053C304 935 411 777 740 749C880 738 674 838 655 771C628 679 916 716 1092 603"/></svg>
+  <div style="left:442px;top:997px">
+    <div class="song" style="font-size:73px;letter-spacing:.05em">末班渡轮</div>
+    <i class="roman" style="font-size:39px">The Last Crossing</i>
+    <p class="data" style="margin-top:70px">短片放映与映后谈　 /　滨海小剧场<br>08.16　 19:30　　　入场时间 19:00</p>
+  </div>
+</article>
+
+<article class="film grain" id="ps-02-b">
+  <div class="frames" style="left:68px;top:462px">
+    <div class="still"><img src="ferry.jpg" class="right" alt="窗纱垂下"></div>
+    <div class="still"><img src="ferry.jpg" class="bottom" alt="风拂起窗纱"></div>
+    <div class="still"><img src="ferry.jpg" class="right bottom" alt="窗外的波光"></div>
+  </div>
+  <svg class="thread" viewBox="0 0 1080 1440"><path d="M-10 947C284 844 524 912 634 770S994 681 1100 515"/></svg>
+  <div style="left:68px;top:714px">
+    <div class="song" style="font-size:49px">风经过的三秒</div>
+    <i class="roman" style="font-size:30px">Three Seconds of Wind</i>
+  </div>
+  <b style="right:69px;top:730px">影像装置</b>
+  <p class="data" style="left:605px;top:886px">海岸放映室　 /　 二层长廊<br>08.17 — 08.31　 10:00 — 17:00</p>
+</article>
+
+<!-- PS-03 / A light signature counterbalances the dense type. -->
+<article class="corner" id="ps-03-a">
+  <div class="mast" style="right:67px;top:65px"><b>花事通信</b>　 <i class="roman" style="font-size:31px">Letters in Season</i>　 /　 Vol. 04</div>
+  <div class="stack">
+    <span>（　　 04.12　　 ）</span><br><span>　　春日花市</span>
+    <h1>SLOW<br>BLOOM</h1>
+    <i style="color:#008552;left:-30px;top:302px;transform:rotate(-9deg);font-size:144px">April</i>
+    <p>慢慢开花　 /　 河岸花房<br><span>10 AM — 5 PM</span></p>
+  </div>
+</article>
+
+<article class="corner" id="ps-03-b" style="background:#eaeaf0">
+  <div class="mast" style="left:65px;top:65px"><b>夜航电台</b>　 <i class="roman" style="font-size:30px">Late Night Radio</i>　 /　 FM 07</div>
+  <div class="stack" style="left:auto;right:82px;text-align:right;top:775px">
+    <span>（　 FRI　 /　 22:00　 ）</span><br><span>ON AIR　　●</span>
+    <h1>AFTER<br>HOURS</h1>
+    <i style="color:#2f42ce;right:-13px;top:318px;transform:rotate(-8deg);font-size:143px">Blue hour</i>
+    <p>午夜蓝调　 /　 黑胶之夜<br><span>冬夜现场录音选集</span></p>
+  </div>
+</article>
+
+<!-- PS-04 / The complete title stays visible even when a character bleeds. -->
+<article id="ps-04-a" style="background:#fdfdfb">
+  <div class="vertical song" style="top:134px;left:522px;font-size:24px">两行诗之间　留一段呼吸</div>
+  <div class="center song glyph" style="top:504px;font-size:345px">间</div>
+  <div style="top:559px;left:315px;width:450px;height:315px;border-inline:2px solid"></div>
+  <div class="center" style="top:1019px;font-size:24px;letter-spacing:.18em">白纸诗会　秋季朗读<br><i class="roman" style="font-size:28px;letter-spacing:.04em">In the Interval</i></div>
+  <p class="center" style="top:1238px;font-size:19px;letter-spacing:.13em">09.21　 /　 19:00　 /　 小满书房</p>
+</article>
+
+<article id="ps-04-b" style="background:#ededec">
+  <div class="song glyph" style="top:133px;left:861px;font-size:453px">岸</div>
+  <div style="left:593px;top:66px;line-height:1.2" class="roman">Field Notes<br><i>08</i></div>
+  <div class="vertical song" style="left:580px;top:234px;font-size:49px">岸　海边手记</div>
+  <div class="roman" style="left:593px;top:864px;font-size:57px;letter-spacing:.14em;line-height:1.8">shore<br><i>journal</i></div>
+  <div class="vertical song" style="right:100px;top:1100px;font-size:24px">岛屿书店　新书展</div>
+</article>
+
+<!-- PS-05 / Full-bleed and local relief. -->
+<article class="blind" id="ps-05-a" style="height:1920px;background:#f3f1e9">
+  <img src="ginkgo.jpg" alt="银杏叶脉压纹" style="width:100%;height:100%;object-fit:cover;opacity:.83">
+  <div class="center" style="top:85px;font-size:30px;line-height:1.05"><b style="font-size:79px;letter-spacing:-.06em">Folio</b><br>纸上植物馆</div>
+  <div style="top:526px;left:65px">Ginkgo</div><div style="top:526px;right:65px">Biloba</div>
+  <div class="center" style="top:900px;font-size:38px;line-height:1.4">
+    <i class="roman" style="font-size:59px">Between Leaves</i><br>植物压纹展
+    <div class="song" style="font-size:194px;margin:24px auto">叶</div>
+    每一条细脉<br>都曾有水经过
+  </div>
+  <div style="text-align:center;bottom:96px;left:150px;width:780px;border-top:1.5px solid;padding-top:23px;font-size:25px">11.02 — 11.30　 /　 东馆二层　 /　 纸艺工作室</div>
+</article>
+
+<article class="blind" id="ps-05-b" style="background:#eff1f5">
+  <svg width="1080" height="1440" fill="none" viewBox="0 0 1080 1440">
+    <defs>
+      <path id="wave" d="M-60 733C102 99 431 17 688 258S918 601 1211 641"/>
+      <path id="tide" d="M-70 556C34 916 399 998 713 855S1080 935 1211 1143"/>
+      <g id="ridge" stroke-width="3"><use href="#wave"/><use href="#tide"/></g>
+      <g id="relief"><use href="#ridge" stroke="#d4d9e0"/><use href="#ridge" stroke="#fff" y="4"/></g>
+      <radialGradient id="pearl" cx=".33" cy=".24" r=".79"><stop stop-color="#fff"/><stop offset=".7" stop-color="#eeeff4"/><stop offset=".97" stop-color="#d9dee6"/><stop offset="1" stop-color="#e9ecf0"/></radialGradient>
+      <filter id="shade" x="-.3" y="-1" width="1.7" height="3"><feGaussianBlur stdDeviation="12"/></filter>
+    </defs>
+    <g opacity=".82">
+      <use href="#relief" y="-83"/><use href="#relief" y="-49"/><use href="#relief" y="-20"/><use href="#relief"/>
+      <use href="#relief" y="16"/><use href="#relief" y="29"/><use href="#relief" y="41"/><use href="#relief" y="52"/>
+    </g>
+    <ellipse cx="686" cy="724" rx="107" ry="23" fill="#b3bbca" opacity=".44" filter="url(#shade)"/>
+    <circle cx="655" cy="617" r="112" fill="url(#pearl)"/>
+  </svg>
+  <p class="vertical song" style="top:54px;right:74px;font-size:27px">声音展　第一回</p>
+  <div class="song" style="top:638px;left:213px;font-size:79px;line-height:1.4">听见<br>潮汐</div>
+  <div class="song" style="top:944px;left:216px;font-size:29px;letter-spacing:.12em">
+    <div style="height:117px;border-left:1px solid;margin-bottom:28px"></div>
+    <span class="vertical">静水馆</span>　<span class="vertical">听音室</span>
+  </div>
+  <p style="top:1300px;left:216px;font-size:24px;letter-spacing:.1em">06.21 — 07.16　 <i class="roman" style="font-size:31px">Tidal Echoes</i></p>
+</article>
+</body>
+</html>
