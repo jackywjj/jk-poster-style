@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>PS-11 随形题注 · 借风与回声 · 排字稿</title>
+<style>
+  body {margin:0; background:#d3d1c9}
+  article {position:relative; width:1086px; height:1448px; margin:0 auto 28px; overflow:hidden; isolation:isolate}
+  article>* {position:absolute; inset:0; width:100%; height:100%}
+  svg {mix-blend-mode:multiply}
+  .ink {fill:currentColor}
+  .lines {fill:none; stroke:currentColor; stroke-width:1.45; opacity:.86}
+  .note {font: 600 31px "Songti SC",STSong,serif; letter-spacing:6px; fill:currentColor}
+  .leader {stroke-width:2; stroke-linecap:round; stroke-dasharray:.5 6.8}
+  #ps-11-a {color:#102d65}
+  #ps-11-b {color:#4c1b0d}
+  .fan {font-family:"Xingkai SC","Kaiti SC",serif; font-weight:300; stroke:url(#dots); stroke-width:6.5; stroke-linejoin:round; fill:url(#dots)}
+  .echo {font:900 250px "Songti SC",STSong,serif; letter-spacing:-6px; fill:url(#hatch)}
+</style>
+<article id="ps-11-a">
+  <img src="edition-03/ps-11-a.png" alt="大幅斜展的靛蓝竹扇，扇面有一道随折痕起伏的留白">
+  <svg viewBox="0 0 1086 1448" xmlns="http://www.w3.org/2000/svg" aria-label="借风">
+    <defs>
+      <pattern id="dots" width="4.45" height="4.45" patternUnits="userSpaceOnUse" patternTransform="rotate(27)">
+        <rect width="4.5" height="4.5" fill="#0c2b6c"/>
+        <circle cx="2.2" cy="2.2" r=".99" fill="#faf9ef" opacity=".79"/>
+      </pattern>
+    </defs>
+    <g class="fan">
+      <text x="31" y="1034" font-size="301">借</text>
+      <text x="80" y="1358" font-size="396">风</text>
+    </g>
+    <g class="lines">
+      <path d="M58 74h34m-17-17v34M1007 1235h28m-14-14v28"/>
+      <path d="M64 274Q144 155 346 86" stroke-dasharray="2 7"/>
+      <path d="M59 266l10 15M341 76l9 19"/>
+      <path class="leader" d="M540 1124h25l38-34M735 1307h115"/>
+    </g>
+    <g class="ink"><circle cx="603" cy="1090" r="4"/><circle cx="850" cy="1307" r="4"/></g>
+    <g class="note"><text x="450" y="1134">扇骨</text><text x="645" y="1317">扇钉</text></g>
+  </svg>
+</article>
+<article id="ps-11-b">
+  <img src="edition-03/ps-11-b.png" alt="深褐色雕版线描圆号，喇叭口朝右上方展开">
+  <svg viewBox="0 0 1086 1448" xmlns="http://www.w3.org/2000/svg" aria-label="回声">
+    <defs>
+      <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(29)">
+        <rect width="5.1" height="5.1" fill="#451406"/>
+        <path d="M2 0V5" stroke="#fff8e7" stroke-width=".7" opacity=".5"/>
+      </pattern>
+    </defs>
+    <text class="echo" transform="translate(78 360) rotate(-13)">回声</text>
+    <g class="lines">
+      <path d="M49 64h32m-16-16v32M989 1367h32m-16-16v32"/>
+      <path class="leader" d="M149 455h-31l-60 68M53 781v58"/>
+      <path d="M779 1412Q951 1345 1026 1168" stroke-dasharray="2 7"/>
+      <path d="M775 1402l8 20M1017 1163l19 9"/>
+    </g>
+    <g class="ink"><circle cx="58" cy="523" r="4"/><circle cx="53" cy="839" r="4"/></g>
+    <g class="note"><text x="166" y="465">号嘴</text><text x="37" y="727">阀<tspan x="37" dy="38">键</tspan></text></g>
+  </svg>
+</article>
+</html>

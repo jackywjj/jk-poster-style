@@ -84,7 +84,8 @@ blockquote { margin:12px 0 0; background:var(--mat); padding:15px 20px; line-hei
   .links { gap:16px; font-size:13px }
   .links .with-icon { gap:6px }
   .intro { display:block; padding:32px 0 14px }
-  h1 { font-size:clamp(36px,10vw,52px) }
+  .intro h1 { font-size:min(8.1vw,52px) }
+  .intro h1 span { font-size:min(.88em,6.3vw) }
   .count { margin-top:18px; font-size:12px }
   .toolbar { margin-bottom:16px; position:relative; padding-bottom:8px }
   .sizes { position:absolute; right:0; bottom:calc(100% + 2px) }
@@ -107,8 +108,6 @@ blockquote { margin:12px 0 0; background:var(--mat); padding:15px 20px; line-hei
 }
 @media (max-width:520px) {
   nav { display:grid; grid-template-columns:repeat(3,auto); column-gap:clamp(20px,8vw,44px) }
-  .intro h1 { font-size:8.1vw }
-  .intro h1 span { font-size:min(.88em,6.3vw) }
   #help svg { display:none }
 }
 @media (max-width:365px) {

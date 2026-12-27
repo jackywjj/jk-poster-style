@@ -1,4 +1,4 @@
-# 杰克的海报风格库 · 使用指南
+# Jacky的海报设计工坊 · 使用指南
 
 [浏览线上 Demo](https://www.aifarmnote.com/jk-poster-style/)　｜　[关于我](https://www.aifarmnote.com/jk-poster-style/about.html)　｜　[本地展厅](../demo/index.html)
 
@@ -42,18 +42,46 @@
 
 [逐图依据与分界](study-002.md#第二辑入库记录) · [参考指纹与归类](../archive/2026-12-26-01/manifest.json) · [素材与生成提示词](materials-002.md)
 
+## 第三辑 · 随形题注
+
+| 编号与适用条件 | 构图和制作方法 | 两种实例 | 防止走样 |
+| --- | --- | --- | --- |
+| PS-11 随形题注 · 自然观察、工艺、乐器、刊物封面 | 放大主物，在轮廓外找能容下短题的空白。沿扇缘错落竖排，或顺号口斜排横题。选一两处值得细看的部件，贴近标注，必要时加引线。 | [A 扇缘竖题《借风》](../demo/posters/ps-11-a.jpg)／[B 号口斜题《回声》](../demo/posters/ps-11-b.jpg) | 换物后重找题位和引线端点。缩到 180 像素宽仍能读题、辨物，原尺寸逐条核对短注所指。 |
+
+[题位对照与入库记录](study-003.md#随形题注入库记录) · [参考指纹与归类](../archive/2026-12-27-01/manifest.json) · [素材与生成提示词](materials-003.md)
+
+**选型分界**　需要换物后仍沿用固定题栏的系列，选 PS-10。需要查阅展期、场次与票务，选 PS-07。单幅作品借轮廓排题、靠短注引导观察，选 PS-11。《借风》用靛蓝网点，《回声》用深褐线描，两种画法都能保留这种图文关系。
+
+### 细网点与随形题注
+
+**先确定图和字的位置。** 「细网点」是用印刷网点表现明暗的手法，可叠加到已有构图。用户说「像素」时，结合参考分清纸上网点、漫画粗网与游戏像素画。指定游戏像素风时保留原方向。
+
+1. **选主物。** 提炼一眼能认出的外轮廓，留住内部空隙和一个关键细节。两个物件先定主次，盘子可以托住水果，盘沿的反差要低于水果。需要平等比较时回到 PS-10 的陈列区。
+2. **按文案排题。** 仅给物件时可留白或加一条有依据的短注。给了短题，先在轮廓旁找凹口、斜边或弧线，顺势放题，中文可用一组横排、竖排或两行错落。注释贴近相应细节，距离较远才加短引线。普通文案去重，裁题后的完整题名照留。题目太长或要查多组场次时，先给文字独立位置。
+3. **用网点塑形。** 从浅纸色和一种主墨开始。暗处增加着墨面积，亮处露纸，中间保留过渡。主物用细点或细方格，选一种为主。图像和大标题分层处理。粗笔画内可少量露纸，中文细笔、短注、日期、标志和最后贴入的码保持清晰。需要准确传达实物色泽时保留原图。
+4. **按症状修正。** 缩到约 180 像素看轮廓。手机宽度出现波纹时，按目标尺寸重做网点或调整间距。原尺寸只剩噪声就重建疏密，暗部糊成块先减墨。标题与物件脱节先改裁切或断行。每次只改出问题的部分，再看导出文件。
+
+| 用在哪儿 | 保留什么 | 可以怎么改 |
+| --- | --- | --- |
+| PS-02 纸上片场 | 纸面、画窗与镜头顺序 | 把图注对准画窗里有意义的一处，线止于窗边。 |
+| PS-08 动势压字 | 动作方向、交接点和完整标题 | 只让动作尾部的网点散开，握点、脸和器材保持可辨。 |
+| PS-10 器物图录 | 固定的题栏、陈列区和日期 | 允许短注随把手、关节等局部移动，题栏不跟着换位。 |
+| PS-11 随形题注 | 轮廓外的题位、与细节对应的短注 | 可换线描、网点或照片。换物时重新安排题位、字向与注释。 |
+
 ## 从参考到成稿
 
 - **输入**　记录尺寸与载体、面向谁、第一眼要读到什么、标题原文、时间地点、必留标识、允许使用的图。信息多时优先扩大正文区域或拆系列，不把必要信息缩成装饰小字。
 - **构图**　写出主视觉的位置、尺度、对齐关系和刻意留空处。指定一个主要变化量，比如「同一主题分别用单窗与三联」。照片、纸纹等可独立生成无字素材，标题和数据再排版。不要从不明出处的海报截取局部冒充原创。
 - **源稿**　首辑的 [HTML 底稿](../assets/edition-01.html) 每个 `article` 对应一张图。复制到单独工作目录，保留样式和目标海报的 `article` 块，改成新 ID，复制需要的相邻素材或改为新图。PS-02 用四格拼版作图源，替换成独立照片时重置图片的定位和尺寸并设置 `object-fit:cover`。仅处理自己编写的可信本地底稿。
 - **第二辑源稿**　复制 [edition-02.html](../assets/edition-02.html) 和相邻的 `edition-02/` 素材目录。PS-07、PS-10 可换图和改文字。更换 PS-07 B 主图时同步修改背景引用。PS-06、PS-08、PS-09 保留整张 PNG 和生成提示词，不能直接改图内的字。
+- **第三辑源稿**　复制 [edition-03.html](../assets/edition-03.html) 和相邻的 `edition-03/` 目录。两张原稿均为 1086 × 1448。换无字底图后，在 SVG 内移动题组、修改短注和引线，按[制作记录](materials-003.md)核对行楷与宋体。
 - **导出**　按所需画幅调整块面和坐标。示例用 Node.js、可由 Node 加载的 Playwright 包和本机 Google Chrome 运行下方命令。一个 `article` 导出一张同名 JPEG，用新目录避免覆盖。也可使用其他排版工具交付同等成品。字形依赖本机字体，首辑使用宋体、苹方、Helvetica Neue、Baskerville、Snell Roundhand 等。替换字体后重新校对。
 - **验收**　按原文逐字核对标题、人名、数字和标点。全尺寸检查断字、字形缺失、边界、遮挡、二维码可扫性。缩到手机宽度看第一视觉是否成立。按需要交付图片和可编辑文件，说明未验证的项目。
 
 ```bash
 node scripts/render.cjs assets/edition-01.html output/proof-01
 node scripts/render.cjs assets/edition-02.html output/proof-02
+node scripts/render.cjs assets/edition-03.html output/proof-03
 ```
 
 本机的 Playwright 来自 Codex 自带的 Node 运行环境。如默认 Node 找不到它，可直接在项目根目录使用以下命令，无需全局安装。
@@ -106,8 +134,8 @@ python3 scripts/embed_qr.py poster.png signup.png map.png -o poster-two.png --co
 
 ## 发布验收
 
-1. 在维护机项目根目录运行 `./tools/sync-demo.sh --dry-run`，核对待传内容与本批变更。预演不会写入服务器。不得把临时文件、参考原图或个人私密资料放进 `demo/`。
-2. 预演符合预期后直接执行 `./tools/sync-demo.sh`。脚本通过 SSH 增量同步，复查 rsync 无剩余差异，再用 HTTPS 请求[线上首页](https://www.aifarmnote.com/jk-poster-style/)和全部展厅文件。每项必须返回 HTTP 200 且内容与本地逐字节相同。
+1. 在维护机项目根目录先运行 `../tools/sync-demo.sh jk-poster-style --check` 检查本地文件，再用 `../tools/sync-demo.sh jk-poster-style --dry-run` 核对本项目展厅和脚本生成的工作区公共首页。预演不会写入服务器。不得把临时文件、参考原图或个人私密资料放进 `demo/`。
+2. 预演符合预期后直接执行 `../tools/sync-demo.sh jk-poster-style`。脚本通过 SSH 增量同步，复查 rsync 无剩余差异，再用 HTTPS 请求[线上首页](https://www.aifarmnote.com/jk-poster-style/)和全部展厅文件。每项必须返回 HTTP 200 且内容与本地逐字节相同。
 3. 用浏览器在桌面和手机宽度打开线上首页，核对新增风格、数量和缩略图，依次打开新增作品，检查说明、前后切换与原图下载。验证[关于我](https://www.aifarmnote.com/jk-poster-style/about.html)可往返。对照本地成品核验下载内容，反馈实测地址和结果。
 4. 工具仅在[维护机](../README.md#自动发布与验证)保存。缺少脚本时保留本地成果并说明未发布。同步或验收失败时定位到具体阶段和文件，修复后重验。报告已上传但未通过的项目，不因缓存差异删除远端文件或绕过证书检查。
 
@@ -116,6 +144,7 @@ python3 scripts/embed_qr.py poster.png signup.png map.png -o poster-two.png --co
 ```bash
 export NODE_PATH="$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules"
 node tools/check-gallery.cjs --local
-./tools/sync-demo.sh --dry-run
-./tools/sync-demo.sh && node tools/check-gallery.cjs
+../tools/sync-demo.sh jk-poster-style --check
+../tools/sync-demo.sh jk-poster-style --dry-run
+../tools/sync-demo.sh jk-poster-style && node tools/check-gallery.cjs
 ```

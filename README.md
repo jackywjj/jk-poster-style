@@ -1,8 +1,8 @@
-# 杰克的海报风格库 · jk-poster-style
+# Jacky的海报设计工坊 · jk-poster-style
 
 [浏览线上 Demo](https://www.aifarmnote.com/jk-poster-style/)　｜　[关于我](https://www.aifarmnote.com/jk-poster-style/about.html)　｜　[使用指南](references/guide.md)　｜　[GitHub](https://github.com/jackywjj/jk-poster-style)
 
-从参考图学习可复用的海报构图，按风格编号制作新海报。[静态展厅](demo/index.html) 已收录 **10 种风格、20 张原创样张**。本地打开可查看原图并另存，通过网站访问可直接下载。样张中的品牌、活动和日期是设计示例。
+从参考图学习可复用的海报构图，按风格编号制作新海报。[静态展厅](demo/index.html) 已收录 **11 种风格、22 张原创样张**。本地打开可查看原图并另存，通过网站访问可直接下载。样张中的品牌、活动和日期是设计示例。
 
 ## 使用
 
@@ -13,6 +13,7 @@
 - 学习更新　`用 $jk-poster-style 跑海报工作流，吸收这批 PDF。列出写回的做法、可改进的旧风格和新构图候选。`
 - 制作单张　`用 $jk-poster-style 的 PS-04 做一张 1080 × 1440 诗会海报，主题「雨」，9 月 18 日晚七点，松林书屋。导出 JPG 和可改文字的源稿。`
 - 制作系列　`用 $jk-poster-style 的 PS-10 做两张 3∶4 器物图录，一张展示六件茶具，一张放大其中的茶壶，题栏和日期位置不变。`
+- 随形题注　`用 $jk-poster-style 的 PS-11 做一张 3∶4 的《听潮》海报。放大一枚海螺，顺着螺壳外沿留白排题，标出螺塔和壳口，保留可编辑文字。`
 - 正式扩库　`用 $jk-poster-style 学习这组海报。先查重，注明拼图和单图的关系。为新方法做两张不同版式的示例，正式归档，更新指南和展厅。`
 - 学习网络图　`用 $jk-poster-style 学习我给的展览官网中的主海报，记录公开出处。与库中最近的风格对比，优先复用已有编号。`
 - 候选预览　`用 Google 搜索音乐海报，选出和现有库不同的方向，每种做两张，先给我看，不入库。`
@@ -52,7 +53,17 @@ python3 scripts/embed_qr.py poster.png signup.png map.png -o poster-final.png --
 
 [第二辑底稿](assets/edition-02.html) 中，PS-07 和 PS-10 可直接编辑文字，其余三种为整图。复做见[素材与生成提示词](references/materials-002.md)。
 
+## 第三辑 · 随形题注
+
+| 风格 | 选用时机 | 原创样张 |
+| --- | --- | --- |
+| PS-11 随形题注 | 主物的轮廓决定短标题的位置，局部细节值得标注 | [借风](demo/posters/ps-11-a.jpg) · [回声](demo/posters/ps-11-b.jpg) |
+
+《借风》的竖题沿扇骨展开，《回声》的横题顺着号口上扬。两张都能在[第三辑底稿](assets/edition-03.html)中调整标题、短注与引线。见[制作指南](references/guide.md#第三辑--随形题注)和[素材与生成提示词](references/materials-003.md)。
+
 ## 学习记录
+
+[003 · 从三张点阵海报学习图文关系](references/study-003.md)　经《借风》《回声》两种画法与题位对照验证，随形题注独立收录为 PS-11。[批次 2026-12-27-01](archive/2026-12-27-01/manifest.json) 记录三张参考图的指纹和出处。
 
 [002 · 五组海报与 50 张单幅](references/study-002.md)　经两张不同主题样稿逐组验证并确认，五种构图收录为 PS-06 至 PS-10。[批次 2026-12-26-01](archive/2026-12-26-01/manifest.json) 记录 28 张主要参考与 3 张总览的指纹和出处。
 
@@ -64,6 +75,6 @@ python3 scripts/embed_qr.py poster.png signup.png map.png -o poster-final.png --
 
 ## 自动发布与验证
 
-每次通过本项目的 Skill 新增风格或公开变体，更新 `demo/` 并通过本地验收后，智能体自动预演、同步、验证并返回[线上展厅](https://www.aifarmnote.com/jk-poster-style/)链接。一批多个风格只发布一次。纯查重、私稿、没有修改展厅或指定「仅本地」时不发布。手动编辑文件不会触发后台上传。
+每次通过本项目的 Skill 新增风格或公开变体，更新 `demo/` 并通过本地验收后，智能体依次执行本地检查、远端预演、同步和线上验证，返回[线上展厅](https://www.aifarmnote.com/jk-poster-style/)链接。一批多个风格只发布一次。纯查重、私稿、没有修改展厅或指定「仅本地」时不发布。手动编辑文件不会触发后台上传。
 
-维护机使用 Git 忽略的 `tools/`，依赖本地 SSH 私钥、已核对的主机指纹、rsync、Python 3 和 curl。预演会连接远端，正式同步仅增量上传展厅内容，保留服务器独有文件。同步后复查文件差异，并通过 HTTPS 逐一核对首页、关于页、样张及其余静态文件。具体步骤见[发布验收](references/guide.md#发布验收)。
+维护机使用工作区的 `../tools/sync-demo.sh jk-poster-style`，依赖本地 SSH 私钥、已核对的主机指纹、rsync、Python 3 和 curl。先用 `--check` 检查本地，再用 `--dry-run` 连接远端预演。正式同步增量上传本项目展厅和脚本生成的工作区公共首页，保留服务器独有文件。同步后复查文件差异，并通过 HTTPS 逐一核对首页、关于页、样张及其余静态文件。具体步骤见[发布验收](references/guide.md#发布验收)。

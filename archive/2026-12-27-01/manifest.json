@@ -1,0 +1,50 @@
+{
+  "batch": "2026-12-27-01",
+  "items": [
+    {
+      "name": "mint-night-lily.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "aba3f2d430ab4f6bf7e9338b54b077a896c9094b1d56a4edff4a9a77312187ef",
+      "dhash": "29402a9005182d4c0dad592448acc6af425e12f912f933c39333921697089620",
+      "id": "2026-12-27-01/01",
+      "source": "https://github.com/v92388375-gif/pixel-style-poster-skill/blob/b93066b52fc2f32bf9ec3a9a6d379b4088d6fd7b/examples/mint-night-lily.png",
+      "role": "单幅海报",
+      "styles": [
+        "PS-11"
+      ],
+      "reason": "百合的两行题名在下行收短，给花瓣留位，短注随露珠定位。",
+      "file": "2026-12-27-01/originals/01.png"
+    },
+    {
+      "name": "deep-teal-butterfly.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "b634c4669700778ca6034cddd19dee28948f1ba93119454817a32853604a943f",
+      "dhash": "9a036ac44ba019c029e4478c0c5c4f1c699c309e9c36463a331881da8c598a38",
+      "id": "2026-12-27-01/02",
+      "source": "https://github.com/v92388375-gif/pixel-style-poster-skill/blob/b93066b52fc2f32bf9ec3a9a6d379b4088d6fd7b/examples/deep-teal-butterfly.png",
+      "role": "单幅海报",
+      "styles": [
+        "PS-11"
+      ],
+      "reason": "左右翅围出题名区域，翅缘和翅根分别引向旁注，裁边后仍可辨认主物。",
+      "file": "2026-12-27-01/originals/02.png"
+    },
+    {
+      "name": "rococo-velvet-grapes.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "38f01827a094bb3ed344b89800a49df34519b265f97410775c3ebedcc2c87c52",
+      "dhash": "0918303805721d6c385a109b22ae206e33479156624e46bd417b3366049d30f2",
+      "id": "2026-12-27-01/03",
+      "source": "https://github.com/v92388375-gif/pixel-style-poster-skill/blob/b93066b52fc2f32bf9ec3a9a6d379b4088d6fd7b/examples/rococo-velvet-grapes.png",
+      "role": "单幅海报",
+      "styles": [
+        "PS-11"
+      ],
+      "reason": "题名随盘沿倾斜，细注移入盘内空处。换主物需改题位，区别于 PS-10 固定题栏。",
+      "file": "2026-12-27-01/originals/03.png"
+    }
+  ]
+}

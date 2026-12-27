@@ -1,4 +1,4 @@
 interface:
-  display_name: "杰克的海报风格库"
-  short_description: "从 PDF 和参考图吸收海报方法并更新 Skill，也可按风格制图和贴码"
+  display_name: "Jacky的海报设计工坊"
+  short_description: "从 PDF、参考图和其他海报 Skill 吸收方法，也可按风格制图和贴码"
   default_prompt: "用 $jk-poster-style 运行海报工作流，查重并拆解这组参考，把可复用的方法写回 Skill，列出值得试做的新构图。"
