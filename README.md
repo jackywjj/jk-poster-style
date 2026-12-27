@@ -2,7 +2,7 @@
 
 [浏览线上 Demo](https://www.aifarmnote.com/jk-poster-style/)　｜　[关于我](https://www.aifarmnote.com/jk-poster-style/about.html)　｜　[使用指南](references/guide.md)　｜　[GitHub](https://github.com/jackywjj/jk-poster-style)
 
-从参考图学习可复用的海报构图，按风格编号制作新海报。[静态展厅](demo/index.html) 已收录 **11 种风格、22 张原创样张**。本地打开可查看原图并另存，通过网站访问可直接下载。样张中的品牌、活动和日期是设计示例。
+从参考图学习可复用的海报构图，按风格编号制作新海报。[静态展厅](demo/index.html) 已收录 **15 种风格、30 张原创样张**。本地打开可查看原图并另存，通过网站访问可直接下载。样张中的品牌、活动、日期和日记是设计示例。
 
 ## 使用
 
@@ -14,6 +14,7 @@
 - 制作单张　`用 $jk-poster-style 的 PS-04 做一张 1080 × 1440 诗会海报，主题「雨」，9 月 18 日晚七点，松林书屋。导出 JPG 和可改文字的源稿。`
 - 制作系列　`用 $jk-poster-style 的 PS-10 做两张 3∶4 器物图录，一张展示六件茶具，一张放大其中的茶壶，题栏和日期位置不变。`
 - 随形题注　`用 $jk-poster-style 的 PS-11 做一张 3∶4 的《听潮》海报。放大一枚海螺，顺着螺壳外沿留白排题，标出螺塔和壳口，保留可编辑文字。`
+- 文字构形　`用 $jk-poster-style 的 PS-12 做一张《潮汐》，用「来」和「回」沿弧线排成浪头。远看能认出浪花，近看能读字。交付 PNG 和可编辑底稿。`
 - 正式扩库　`用 $jk-poster-style 学习这组海报。先查重，注明拼图和单图的关系。为新方法做两张不同版式的示例，正式归档，更新指南和展厅。`
 - 学习网络图　`用 $jk-poster-style 学习我给的展览官网中的主海报，记录公开出处。与库中最近的风格对比，优先复用已有编号。`
 - 候选预览　`用 Google 搜索音乐海报，选出和现有库不同的方向，每种做两张，先给我看，不入库。`
@@ -61,7 +62,20 @@ python3 scripts/embed_qr.py poster.png signup.png map.png -o poster-final.png --
 
 《借风》的竖题沿扇骨展开，《回声》的横题顺着号口上扬。两张都能在[第三辑底稿](assets/edition-03.html)中调整标题、短注与引线。见[制作指南](references/guide.md#第三辑--随形题注)和[素材与生成提示词](references/materials-003.md)。
 
+## 第四辑 · 像素海报
+
+| 风格 | 选用时机 | 原创样张 |
+| --- | --- | --- |
+| PS-12 文字构形 | 想让观众先看见轮廓，再读出组成它的字 | [化蝶](demo/posters/ps-12-a.jpg) · [单曲循环](demo/posters/ps-12-b.jpg) |
+| PS-13 点阵日记 | 用一张近景、时间和一句手记记录具体瞬间 | [剪短以后](demo/posters/ps-13-a.jpg) · [第一炉](demo/posters/ps-13-b.jpg) |
+| PS-14 浅染反白 | 在满版墨色里用纸白表现主体的明暗 | [浮游](demo/posters/ps-14-a.jpg) · [去野](demo/posters/ps-14-b.jpg) |
+| PS-15 单物小签 | 一件物品占满画面，只配一句靠近边角的小字 | [半个秋天](demo/posters/ps-15-a.jpg) · [夏天开到三档](demo/posters/ps-15-b.jpg) |
+
+[第四辑底稿](assets/edition-04.html) 可离线打开。两张文字构形由[排字脚本](scripts/typeset-04.cjs)逐字排成，其余六张保留无字底图和可编辑的文字层。见[选型与校稿](references/guide.md#第四辑--像素海报)和[素材与复做说明](references/materials-004.md)。
+
 ## 学习记录
+
+[003 续 · 四种像素海报](references/study-003.md#第四辑入库记录)　根据同一项目的文字说明，分别做了两张不同主题的中文海报，确认后收录为 PS-12 至 PS-15。[批次 2026-12-27-02](archive/2026-12-27-02/manifest.json) 记录本项目八张原创确认稿的指纹和归类。
 
 [003 · 从三张点阵海报学习图文关系](references/study-003.md)　经《借风》《回声》两种画法与题位对照验证，随形题注独立收录为 PS-11。[批次 2026-12-27-01](archive/2026-12-27-01/manifest.json) 记录三张参考图的指纹和出处。
 

@@ -1,0 +1,125 @@
+{
+  "batch": "2026-12-27-02",
+  "items": [
+    {
+      "name": "butterfly.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "20d09867035fc6a9159e94ee30101c98950648f9a7cefeeb9e6d116a0c7526fd",
+      "dhash": "06804961896e649178413e832f0b9136886c9d469f064f0c98c69612486801e0",
+      "id": "2026-12-27-02/01",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-12"
+      ],
+      "reason": "《化蝶》采用翼面排字。重复的汉字排成对称翼室，触须由「飞」组成，蝶身竖读「蝴蝶翩翩飞入花间」。",
+      "file": "2026-12-27-02/originals/01.png"
+    },
+    {
+      "name": "vinyl.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "72dd5ba5ba78d1b07f285bfdb08ec6b8284c120516885ad91c354aa0c4a3cca2",
+      "dhash": "5c0141f180fc320e795fb83b5d075d055d15ee83178b28c6007cc1fa52cd52c5",
+      "id": "2026-12-27-02/02",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-12"
+      ],
+      "reason": "《单曲循环》采用同心字轨。让「单曲循环」绕着轴心排成唱片，在细圈里换成「再听一遍」。改变字的疏密和墨色，留出两道反光。",
+      "file": "2026-12-27-02/originals/02.png"
+    },
+    {
+      "name": "hair.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "34d5f9436ed88a4a0d24df5d52334166e642684cba7b880422eba99a765a6175",
+      "dhash": "344527036cba605c02c60df301d911f306f5176901d743c61a4d044a092c892c",
+      "id": "2026-12-27-02/03",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-13"
+      ],
+      "reason": "《剪短以后》采用风中侧影。四月十七日，风吹过刚剪短的头发。橙色虚线在肩头打了个转，把视线带到页脚的手记。",
+      "file": "2026-12-27-02/originals/03.png"
+    },
+    {
+      "name": "bake.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "fe18c4ff75c69da9a688b87d89656c2c66be66950ec09a4c25332f11a8feb583",
+      "dhash": "2c062b03230331a9c1ad4e1399d72457383e0e3c34f27acb726a2d2436929282",
+      "id": "2026-12-27-02/04",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-13"
+      ],
+      "reason": "《第一炉》采用清晨出炉。十一月九日，表盘和手记都指向清晨六点二十。顺着酥皮碎屑和点线，读到掰下一个角时的天色。",
+      "file": "2026-12-27-02/originals/04.png"
+    },
+    {
+      "name": "drift.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "63a5d851b0e594c4a39213cd68e8b47dd89a6d219dac9600fb9b6e8171a36092",
+      "dhash": "5de1ede0cfc6ce41c9e8cb413fa73b457687e90eb0c3c4c1e049ecc2061a4603",
+      "id": "2026-12-27-02/05",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-14"
+      ],
+      "reason": "《浮游》采用蓝底透白。水母的伞缘和触须从蓝色墨层里浮出来。左上角的竖题沿用纸白，给伞缘留下空隙。",
+      "file": "2026-12-27-02/originals/05.png"
+    },
+    {
+      "name": "gallop.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "d4aee5a375673933520e3aed237f2248c2f04f7a689f28dfd65bf77273cc7bc4",
+      "dhash": "08ff0df70cc738c7180f042313991f94d9a6372533b14cb694dbc14d41c7817d",
+      "id": "2026-12-27-02/06",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-14"
+      ],
+      "reason": "《去野》采用白点散入尘雾。白马横跨玫瑰色的纸面，马鬃和蹄下的尘粒逐渐散成细白点。上方的行楷跟着奔跑方向向右上扬。",
+      "file": "2026-12-27-02/originals/06.png"
+    },
+    {
+      "name": "ruby.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "76d6a17067b26620bb5e35a46aeae2fc62ad6db17400edde648f9af7199ad04d",
+      "dhash": "062b21678263026533840e9a199b1b8545600e3e39516329209784a7407e3870",
+      "id": "2026-12-27-02/07",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-15"
+      ],
+      "reason": "《半个秋天》采用剖面横签。放大石榴，让籽粒和果皮占满画面。左下角只留四个字，旁边三粒小点呼应石榴籽。",
+      "file": "2026-12-27-02/originals/07.png"
+    },
+    {
+      "name": "fan.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "8225795d3e23493fab9e076aa1955a4b0b9a3e3efe895e848f00b2a6813c4d0b",
+      "dhash": "20b84a3c9c7e16ed3ad9863dc43d9acd324f04cf8ccd40f930e509b9493c04e0",
+      "id": "2026-12-27-02/08",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-15"
+      ],
+      "reason": "《夏天开到三档》采用整物竖签。保留台扇的整圈网罩，把六个字竖排在右下方的空隙里。三条短线呼应风速档位。",
+      "file": "2026-12-27-02/originals/08.png"
+    }
+  ]
+}
