@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>PS-16 穿字入白 · BLOOM / TIME</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin:0; background:#cccac2 }
+  article { position:relative; width:1086px; height:1448px; margin:0 auto 32px; overflow:hidden }
+  .window { position:absolute; top:56px; right:56px; display:block }
+  .art { display:block; width:100%; height:100% }
+  svg { position:absolute; inset:0; width:100%; height:100% }
+  .headline { font:700 265px "Bodoni 72",Didot,serif; letter-spacing:-10px; }
+  .poem {
+    position:absolute; left:56px; top:53px; font: 400 27px/35px "Courier New", Courier, monospace;
+    letter-spacing:-.3px; -webkit-text-stroke:.28px; mix-blend-mode:multiply
+  }
+  p { margin:0 0 29px }
+  #ps-16-a { color:#103c33 }
+  #ps-16-b { color:#532e1c }
+</style>
+<article id="ps-16-a">
+  <img class="art" src="edition-05/ps-16-a.png" alt="A sunflower and its unopened companion">
+  <svg viewBox="0 0 1086 1448" xmlns="http://www.w3.org/2000/svg" aria-label="BLOOM">
+    <defs>
+      <pattern id="ink" patternUnits="userSpaceOnUse" width="4.4" height="4.4" patternTransform="rotate(24)">
+        <rect width="4.5" height="4.5" fill="#022d32"/>
+        <circle cx="2" cy="2" r=".79" fill="#438480"/>
+        <circle cx="1.6" cy="2.2" r=".57" fill="#ce9748"/>
+      </pattern>
+      <mask id="petals" maskUnits="userSpaceOnUse">
+        <rect width="1086" height="1448" fill="white"/>
+        <path fill="black" d="M314 645 Q321 609 338 594 Q361 601 381 626 Q388 579 397 566 Q448 636 435 699 Q429 735 400 775 393 801 L381 832 L357 832Z"/>
+      </mask>
+      <radialGradient id="veil"><stop stop-color="#fff3de" stop-opacity="1"/><stop offset=".53" stop-color="#fff3de" stop-opacity=".95"/><stop offset="1" stop-color="#fff3de" stop-opacity="0"/></radialGradient>
+    </defs>
+    <g opacity="0.65" fill="url(#veil)">
+      <ellipse cx="6" cy="706" rx="263" ry="242"/>
+      <ellipse cx="1068" cy="709" rx="490" ry="260"/>
+    </g>
+    <text class="headline" x="25" y="809" textLength="1026" lengthAdjust="spacingAndGlyphs" fill="url(#ink)" mask="url(#petals)">BLOOM</text>
+  </svg>
+  <div class="poem">
+    <p>One sun spills over<br>the edge of a leaf.</p>
+    <p>The other waits,<br>folded in green.</p>
+  </div>
+  <img class="window" width="176" height="172" src="edition-05/ps-16-a-window.png" alt="ORIGINAL · Sunflower by Don McCulley">
+</article>
+<article id="ps-16-b">
+  <img class="art" src="edition-05/ps-16-b.png" alt="TIME">
+  <div class="poem">
+    <p>Two hands divide<br>the afternoon.</p>
+    <p>A bare branch holds<br>the sky together.</p>
+  </div>
+  <img class="window" width="176" height="266" src="edition-05/ps-16-b-window.png" alt="ORIGINAL · Big Ben by CyberXRef">
+</article>
+</html>

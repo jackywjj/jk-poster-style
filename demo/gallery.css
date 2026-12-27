@@ -67,9 +67,13 @@ blockquote { margin:12px 0 0; background:var(--mat); padding:15px 20px; line-hei
 @media (hover:hover) and (prefers-reduced-motion:no-preference) {
   .card:hover img { transform:translateY(-3px) scale(1.025) }
 }
+@media (max-width:1439px) {
+  nav { column-gap:8px }
+}
 @media (max-width:1359px) {
-  nav { display:grid; grid-template-columns:repeat(8,max-content); max-width:860px }
+  nav { display:grid; grid-template-columns:repeat(9,max-content); max-width:920px }
   nav button { min-height:42px }
+  nav button:first-child { grid-row:span 2; align-self:center }
 }
 @media (max-width:1120px) {
   #grid { grid-template-columns:repeat(4,minmax(0,1fr)) }
@@ -79,6 +83,9 @@ blockquote { margin:12px 0 0; background:var(--mat); padding:15px 20px; line-hei
   #grid.large { grid-template-columns:repeat(2,minmax(0,1fr)) }
   .spread { grid-template-columns:52% 48% }
   .print { padding:20px }
+}
+@media (max-width:800px) {
+  nav { font-size:14px }
 }
 @media (max-width:720px) {
   body { width:91% }
@@ -93,7 +100,7 @@ blockquote { margin:12px 0 0; background:var(--mat); padding:15px 20px; line-hei
   .count { margin-top:18px; font-size:12px }
   .toolbar { margin-bottom:16px; position:relative; padding-bottom:8px }
   .sizes { position:absolute; right:0; bottom:calc(100% + 2px) }
-  nav { gap:2px 8px; font-size:14px }
+  nav { row-gap:2px }
   nav button { min-height:33px }
   nav button[aria-pressed=true]::after { bottom:1px; background:var(--accent) }
   #grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:23px 14px }
@@ -110,8 +117,11 @@ blockquote { margin:12px 0 0; background:var(--mat); padding:15px 20px; line-hei
   #manual { padding:36px 24px 28px }
   footer { font-size:11px; flex-wrap:wrap; gap:10px; margin-top:45px }
 }
-@media (max-width:575px) {
+@media (max-width:639px) {
   nav { grid-template-columns:repeat(4,max-content) }
+  nav button:first-child { grid-area:1 / 1 / 2 / -1; justify-self:start }
+  .sizes { bottom:auto; top:0 }
+  .sizes button { height:33px }
 }
 @media (max-width:520px) {
   #help svg { display:none }

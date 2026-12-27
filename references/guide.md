@@ -42,6 +42,8 @@
 
 [逐图依据与分界](study-002.md#第二辑入库记录) · [参考指纹与归类](../archive/2026-12-26-01/manifest.json) · [素材与生成提示词](materials-002.md)
 
+**有原照时**　PS-08 先保住动作与接触点，再把遮挡移到次要笔画。PS-09 可以从天空明暗选择字色，保持整题净空。若下方场景中的主体必须穿过题名并伸入纸白，见 [PS-16 穿字入白的选型分界](study-004.md#与现有风格的分界)。
+
 ## 第三辑 · 随形题注
 
 | 编号与适用条件 | 构图和制作方法 | 两种实例 | 防止走样 |
@@ -81,6 +83,20 @@
 
 [第四辑入库记录](study-003.md#第四辑入库记录) · [八张原创样张指纹](../archive/2026-12-27-02/manifest.json) · [排字与素材](materials-004.md)
 
+## 第五辑 · 穿字入白
+
+| 编号与适用条件 | 构图和制作方法 | 两种实例 | 防止走样 |
+| --- | --- | --- | --- |
+| PS-16 穿字入白 · 摄影海报、旅行纪念、诗集封面 | 沿主体从下方场景找到适合遮挡笔画的窄处，把大字横排到这一层。主体越过字顶，轮廓伸进上方留白。 | [A 花瓣越字《BLOOM》](../demo/posters/ps-16-a.jpg)／[B 塔尖入白《TIME》](../demo/posters/ps-16-b.jpg) | 缩小仍能认全题名，放大可沿主体追到原场景。遮住关键笔画就先移字，避免拉长或截断主体。 |
+
+宽花盘只让几片花瓣遮住局部弧线，窄塔身可移到两字交界。完整题名只需放进天空时用 PS-09，沿轮廓摆题并标部件时用 PS-11。需要突出动作方向时对照 PS-08。短诗、彩色半调和原照小窗均可按委托取舍。
+
+[构图与返修](photo-posters.md#ps-16-穿字入白) · [入库记录](study-004.md#第五辑入库记录) · [摄影来源与复做](materials-005.md)
+
+## 照片转海报
+
+按[八步流程](photo-posters.md)先看原照和不可变关系，再选择构图。自由命题可用[十段式提示词](workflow.md#十段式提示词)。只加彩色半调时保留原布局，用圆点的着墨面积表现亮暗，照片与标题分别试印。保留皮肤、花脉、建筑棱线等识别细节。PS-14 仍以纸白显形为准，PS-11 仍以轮廓决定题位。
+
 ## 从参考到成稿
 
 - **输入**　记录尺寸与载体、面向谁、第一眼要读到什么、标题原文、时间地点、必留标识、允许使用的图。信息多时优先扩大正文区域或拆系列，不把必要信息缩成装饰小字。
@@ -89,6 +105,7 @@
 - **第二辑源稿**　复制 [edition-02.html](../assets/edition-02.html) 和相邻的 `edition-02/` 素材目录。PS-07、PS-10 可换图和改文字。更换 PS-07 B 主图时同步修改背景引用。PS-06、PS-08、PS-09 保留整张 PNG 和生成提示词，不能直接改图内的字。
 - **第三辑源稿**　复制 [edition-03.html](../assets/edition-03.html) 和相邻的 `edition-03/` 目录。两张原稿均为 1086 × 1448。换无字底图后，在 SVG 内移动题组、修改短注和引线，按[制作记录](materials-003.md)核对行楷与宋体。
 - **第四辑源稿**　复制 [edition-04.html](../assets/edition-04.html) 与相邻的 `edition-04/` 目录。PS-12 的字阵由[排字脚本](../scripts/typeset-04.cjs)生成。PS-13 至 PS-15 的六张无字底图可以换图后单独改字。大批量改字前看[复做说明](materials-004.md)，避免重新排字覆盖手工改稿。
+- **第五辑源稿**　复制 [edition-05.html](../assets/edition-05.html) 与相邻的 `edition-05/` 目录。两张短诗均可改。《BLOOM》的字形与遮挡范围可调，《TIME》的大字已包含在主图中。换图时按[复做说明](materials-005.md)替换小窗，避免旧照片跟着底稿进入成品。
 - **导出**　按所需画幅调整块面和坐标。示例用 Node.js、可由 Node 加载的 Playwright 包和本机 Google Chrome 运行下方命令。一个 `article` 导出一张同名 JPEG，用新目录避免覆盖。也可使用其他排版工具交付同等成品。字形依赖本机字体，首辑使用宋体、苹方、Helvetica Neue、Baskerville、Snell Roundhand 等。替换字体后重新校对。
 - **验收**　按原文逐字核对标题、人名、数字和标点。全尺寸检查断字、字形缺失、边界、遮挡、二维码可扫性。缩到手机宽度看第一视觉是否成立。按需要交付图片和可编辑文件，说明未验证的项目。
 
@@ -97,6 +114,7 @@ node scripts/render.cjs assets/edition-01.html output/proof-01
 node scripts/render.cjs assets/edition-02.html output/proof-02
 node scripts/render.cjs assets/edition-03.html output/proof-03
 node scripts/render.cjs assets/edition-04.html output/proof-04
+node scripts/render.cjs assets/edition-05.html output/proof-05
 ```
 
 本机的 Playwright 来自 Codex 自带的 Node 运行环境。如默认 Node 找不到它，可直接在项目根目录使用以下命令，无需全局安装。
@@ -105,6 +123,26 @@ node scripts/render.cjs assets/edition-04.html output/proof-04
 NODE_PATH="$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules" \
   node scripts/render.cjs assets/edition-01.html output/proof-01
 ```
+
+## 原图小窗
+
+用户希望在成品上对照照片时才加入。先检查原件是否适合随成品展示，特别留意已经从主图裁去的人脸、标志、地址和码图。只做校对时把原文件与成稿并排打开即可。
+
+1. 先在无小窗、无二维码底稿上排完诗句、主体和标志。留出照片、细框和下方一行标注的空间。不要让图像模型绘制原图缩略图。
+2. 用 [embed_original.cjs](../scripts/embed_original.cjs) 读取本地 PNG 或 JPEG 底稿和原始照片。沿用[底稿导出的运行环境](#从参考到成稿)，本机以 Node.js 26、Playwright 和 Chrome 验证。脚本在离线页面使用原照的显示方向，整幅等比缩放，不裁切、不加滤镜，边框画在外侧。输出到已有目录中的新 PNG。
+3. 查看命令返回的 `photo`（照片）与 `bounds`（含框和标注）矩形。与输入原照逐边对看，核朝向、比例、色彩和文字。脚本仅按背景亮度变化、题注反差与所给保护区筛选，不识别人脸、语义或文字。贴错位置先改底稿或保护区，别覆盖原件。还要贴码时用此结果继续[最后贴码](#二维码后期嵌入)。
+
+```bash
+# 保留左上诗句和中部主体。按实际画布填写保护区，示例为 1086 × 1448。
+node scripts/embed_original.cjs poster.png photo.jpg -o with-original.png \
+  --corner tr --width 16 --margin 56 --avoid 48,48,650,238 --avoid 320,310,420,1110
+# 自动先试右上，再试左上。题注也可用中文。
+node scripts/embed_original.cjs poster.png photo.jpg -o with-photo.png --label 原图 --color '#17372f'
+```
+
+- `--width` 指照片占海报宽度的百分比，默认 16。诗意试稿取 15–18。照片高度随原比例变化，竖照要预留更多空间。默认边距为短边的 5%，`--margin` 用像素指定。
+- `--corner` 默认 `auto`。指定 `tr` 右上、`tl` 左上、`br` 右下或 `bl` 左下时固定该角。按成稿左上角为原点，用 `--avoid x,y,宽,高` 多次标出不能覆盖的矩形，包括后贴码的位置。没有可用角落就停止输出，重新留白。
+- `--label` 默认为 `ORIGINAL`，可换成一行短标注。`--color` 接受六位十六进制颜色，作用于框线和标注。保留原照原文件，嵌入图经过尺寸重采样与浏览器色彩管理，不能用作原件备份。
 
 ## 二维码后期嵌入
 

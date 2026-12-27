@@ -2,15 +2,16 @@
 
 [浏览线上 Demo](https://www.aifarmnote.com/jk-poster-style/)　｜　[关于我](https://www.aifarmnote.com/jk-poster-style/about.html)　｜　[使用指南](references/guide.md)　｜　[GitHub](https://github.com/jackywjj/jk-poster-style)
 
-从参考图学习可复用的海报构图，按风格编号制作新海报。[静态展厅](demo/index.html) 已收录 **15 种风格、30 张原创样张**。本地打开可查看原图并另存，通过网站访问可直接下载。样张中的品牌、活动、日期和日记是设计示例。
+从参考图学习可复用的海报构图，按风格编号制作新海报。[静态展厅](demo/index.html) 已收录 **16 种风格、32 张原创样张**。本地打开可查看原图并另存，通过网站访问可直接下载。样张中的品牌、活动、日期和日记是设计示例。
 
 ## 使用
 
 项目根目录即 Skill 目录，入口为 [SKILL.md](SKILL.md)。在当前项目可让智能体读取入口文件。若需跨项目自动发现，可将整个项目目录链接到所用平台的技能目录，保持目录名为 `jk-poster-style`。查重、归档和维护展厅时应指向同一份源库。
 
-在本项目说 **「海报工作流」**，默认[拆解参考并更新 Skill](references/workflow.md#学习与更新)。下次提供 PDF 或图片即可继续。只做成品时按[用途和构成](references/workflow.md#制作海报)选版式。方法更新和候选研究不改公开展厅。
+在本项目说 **「海报工作流」**，默认[拆解参考并更新 Skill](references/workflow.md#学习与更新)。下次提供提示词、PDF 或图片即可继续。只做成品时按[用途和构成](references/workflow.md#制作海报)选版式。方法更新和候选研究不改公开展厅。
 
 - 学习更新　`用 $jk-poster-style 跑海报工作流，吸收这批 PDF。列出写回的做法、可改进的旧风格和新构图候选。`
+- 穿字入白　`用 $jk-poster-style 的 PS-16 把这张照片做成 3∶4 海报。保留原来的视角和主体比例，从画面取色。让主体穿过大字进入留白，右上角保留完整原图小窗。`
 - 制作单张　`用 $jk-poster-style 的 PS-04 做一张 1080 × 1440 诗会海报，主题「雨」，9 月 18 日晚七点，松林书屋。导出 JPG 和可改文字的源稿。`
 - 制作系列　`用 $jk-poster-style 的 PS-10 做两张 3∶4 器物图录，一张展示六件茶具，一张放大其中的茶壶，题栏和日期位置不变。`
 - 随形题注　`用 $jk-poster-style 的 PS-11 做一张 3∶4 的《听潮》海报。放大一枚海螺，顺着螺壳外沿留白排题，标出螺塔和壳口，保留可编辑文字。`
@@ -19,6 +20,14 @@
 - 学习网络图　`用 $jk-poster-style 学习我给的展览官网中的主海报，记录公开出处。与库中最近的风格对比，优先复用已有编号。`
 - 候选预览　`用 Google 搜索音乐海报，选出和现有库不同的方向，每种做两张，先给我看，不入库。`
 - 双码海报　`为这张海报的右下角预留双码位置，左边贴报名码，右边贴地图码，保留底稿并核验成品。`
+
+## 照片转海报
+
+按[八步流程](references/photo-posters.md)从原照判断构图，按[十段式提示词](references/workflow.md#十段式提示词)写清保护项与验收条件。原图小窗按需加入，使用 [Node.js 工具](scripts/embed_original.cjs)从原始照片等比缩放，另存新 PNG。先排字，再嵌原照，二维码最后贴。运行环境、保护区和选位见[原图小窗](references/guide.md#原图小窗)。
+
+```bash
+node scripts/embed_original.cjs poster.png photo.jpg -o poster-proof.png --corner tr --width 16
+```
 
 ## 给海报贴二维码
 
@@ -73,7 +82,17 @@ python3 scripts/embed_qr.py poster.png signup.png map.png -o poster-final.png --
 
 [第四辑底稿](assets/edition-04.html) 可离线打开。两张文字构形由[排字脚本](scripts/typeset-04.cjs)逐字排成，其余六张保留无字底图和可编辑的文字层。见[选型与校稿](references/guide.md#第四辑--像素海报)和[素材与复做说明](references/materials-004.md)。
 
+## 第五辑 · 穿字入白
+
+| 风格 | 选用时机 | 原创样张 |
+| --- | --- | --- |
+| PS-16 穿字入白 | 主体从下方场景穿过大字，越过字顶伸入留白 | [BLOOM](demo/posters/ps-16-a.jpg) · [TIME](demo/posters/ps-16-b.jpg) |
+
+《BLOOM》让花瓣遮住第一个 O 的部分弧线，《TIME》让塔尖从 I 与 M 之间升起。两张都能在[第五辑底稿](assets/edition-05.html)中调整短诗和小窗，《BLOOM》还可重排大字与花瓣的交点。见[选型与校稿](references/guide.md#第五辑--穿字入白)和[摄影来源与复做](references/materials-005.md)。
+
 ## 学习记录
+
+[004 · 从提示词到照片海报](references/study-004.md)　吸收图文冲突处理、取色与分层校稿。通过向日葵和钟楼两种题材验证「穿字入白」，独立收录为 PS-16。[批次 2026-12-27-03](archive/2026-12-27-03/manifest.json) 记录两张摄影原照与两张确认稿的指纹和归类。
 
 [003 续 · 四种像素海报](references/study-003.md#第四辑入库记录)　根据同一项目的文字说明，分别做了两张不同主题的中文海报，确认后收录为 PS-12 至 PS-15。[批次 2026-12-27-02](archive/2026-12-27-02/manifest.json) 记录本项目八张原创确认稿的指纹和归类。
 

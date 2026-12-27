@@ -1,0 +1,65 @@
+{
+  "batch": "2026-12-27-03",
+  "items": [
+    {
+      "name": "Sunflower_Public_Domain.jpg",
+      "width": 5040,
+      "height": 4000,
+      "sha256": "3e2f7dcc69e6fd59ecc83ecb146f06a8adc7221df9a4d24ce6fc388efd921413",
+      "dhash": "2a46265e1c3a3b2427c163d2c1d4c5cd45cc638e6793ac1b389c6a1f620fb217",
+      "id": "2026-12-27-03/01",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunflower_Public_Domain.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-16"
+      ],
+      "reason": "Don McCulley，2018 年，CC0 1.0。《BLOOM》的原照，核对花盘、花苞和茎叶的相对位置。",
+      "file": "2026-12-27-03/originals/01.jpeg"
+    },
+    {
+      "name": "Big_Ben,_London,_UK.JPG",
+      "width": 2448,
+      "height": 3264,
+      "sha256": "8c114b72676063a58a8e292fb3e8805bf816ae1f21a05e9cda4dae828389433f",
+      "dhash": "7cef5e7f0e5bc25ff4efbce64c6cf466fc62f8690868e964f9269140b04394c3",
+      "id": "2026-12-27-03/02",
+      "source": "https://commons.wikimedia.org/wiki/File:Big_Ben,_London,_UK.JPG",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-16"
+      ],
+      "reason": "CyberXRef，2013 年，CC0 1.0。《TIME》的仰拍原照，核对塔尖、钟面、街景和右侧树枝的位置。",
+      "file": "2026-12-27-03/originals/02.jpeg"
+    },
+    {
+      "name": "bloom.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "03518669ec1b1136b8a343893c3adfb8fe0e270cf039e61ddcef4d277b42918e",
+      "dhash": "04132c114801800a8800a24119954a654ae985e885eec7c6c71b781cd21fa20e",
+      "id": "2026-12-27-03/03",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-16"
+      ],
+      "reason": "《BLOOM》由本批第 1 张原照改编。上缘花瓣越过 L 和第一个 O 的交界进入留白，保留字腔和下方茎叶。",
+      "file": "2026-12-27-03/originals/03.png"
+    },
+    {
+      "name": "time.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "1f2437ba4ab2e8da3ba793958ba3f720e7c12087b68aa35fe3498852438460d9",
+      "dhash": "18131c130c110111a5ae99b721ea256b24ab24aa20c598e010a8d2443294b08e",
+      "id": "2026-12-27-03/04",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-16"
+      ],
+      "reason": "《TIME》由本批第 2 张原照改编。塔身从 I 和 M 之间穿过，塔尖伸入纸白，保留右侧街景。",
+      "file": "2026-12-27-03/originals/04.png"
+    }
+  ]
+}
