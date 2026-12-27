@@ -117,6 +117,18 @@
 
 [摄影构图怎么选](photo-posters.md#摄影构图怎么选) · [逐图拆解与入库记录](study-006.md) · [摄影来源与复做](materials-007.md) · [第七批清单](../archive/2026-12-27-05/manifest.json)
 
+## 第八辑 · 摄影重构
+
+| 编号与适用条件 | 构图和制作方法 | 两种实例 | 防止走样 |
+| --- | --- | --- | --- |
+| PS-27 异物同构 · 唱片封面、品牌广告、创意摄影 | 统一两件东西的视角、光向和比例。在共有轮廓上接合，给双方各留一个识别点。 | [A 半枚唱片《酸调》](../demo/posters/ps-27-a.jpg)／[B 伞盖与触须《海底有雨》](../demo/posters/ps-27-b.jpg) | 盖住题字还能叫出两件东西，再查圆心、外缘和材质交界。 |
+| PS-28 微缩造景 · 生活方式、行业宣传、节日创意 | 保留一个熟悉的尺度参照，再让人物的动作回应地形。用投影、涟漪或接触面交代重量。 | [A 杯中划艇《晨渡》](../demo/posters/ps-28-a.jpg)／[B 琴键施工《休止一拍》](../demo/posters/ps-28-b.jpg) | 先认出物件，再看人物的动作。换掉物件后，动作也应随之改变。 |
+| PS-29 悬浮拆解 · 分层食品、产品展示、结构科普 | 在完整物体上定轴线，保持各层的相对尺寸与透视，逐件拉开距离。核实后再标部件名。 | [A 六层汉堡《层层有味》](../demo/posters/ps-29-a.jpg)／[B 斜向镜组《光路》](../demo/posters/ps-29-b.jpg) | 沿轴线合拢，检查次序和朝向。商品与技术说明需核实配料或零件。 |
+| PS-30 实物成字 · 手作、文旅、创意字标 | 先定短词、笔画粗细和最小留空。顺着材料的弯折、堆积或聚散走笔，保留边缘和接触阴影。 | [A 毛线连笔《绕个圈》](../demo/posters/ps-30-a.jpg)／[B 浪花写信《潮汐来信》](../demo/posters/ps-30-b.jpg) | 缩图读拼写，放大看纤维、交叠与空隙。固定文字另排并核对。 |
+| PS-31 拼照成景 · 旅行手记、纪念摄影、街头影像 | 各块共用同一幅取景和比例，主相纸包住人物。对齐后小幅转动、错开，检查边框遮挡。 | [A 白边海湾《望岛》](../demo/posters/ps-31-a.jpg)／[B 黑边车窗《兜风》](../demo/posters/ps-31-b.jpg) | 顺着地平线或车身读过去，检查脸、手和显眼小物有无重影或截断。 |
+
+[摄影构图怎么选](photo-posters.md#摄影构图怎么选) · [逐图拆解与入库记录](study-007.md) · [摄影来源与复做](materials-008.md) · [第八批清单](../archive/2026-12-27-06/manifest.json)
+
 ## 照片转海报
 
 按[八步流程](photo-posters.md)先看原照和不可变关系，再选择构图。自由命题可用[十段式提示词](workflow.md#十段式提示词)。只加彩色半调时保留原布局，用圆点的着墨面积表现亮暗，照片与标题分别试印。保留皮肤、花脉、建筑棱线等识别细节。PS-14 仍以纸白显形为准，PS-11 仍以轮廓决定题位。
@@ -132,6 +144,7 @@
 - **第五辑源稿**　复制 [edition-05.html](../assets/edition-05.html) 与相邻的 `edition-05/` 目录。两张短诗均可改。《BLOOM》的字形与遮挡范围可调，《TIME》的大字已包含在主图中。换图时按[复做说明](materials-005.md)替换小窗，避免旧照片跟着底稿进入成品。
 - **第六辑源稿**　复制 [edition-06.html](../assets/edition-06.html) 与相邻的 `edition-06/` 目录。PS-17 改主标题要换 SVG 字形，PS-19 换图要同时换底图和镜内图，PS-20 须按新透视重定四角。PS-18 和 PS-21 已分离画面与题字。参数及替换步骤见[复做说明](materials-006.md)。
 - **第七辑源稿**　复制 [edition-07.html](../assets/edition-07.html) 与相邻的 `edition-07/` 目录。十张均可重排文字。PS-22 至 PS-25 需在画面层处理内景、投影、线稿或色影。PS-26 可在 SVG 中调整纸边和题字。具体见[复做说明](materials-007.md)。
+- **第八辑源稿**　复制 [edition-08.html](../assets/edition-08.html) 与相邻的 `edition-08/` 目录。图外题字可单独修改。PS-27 至 PS-29 的造型与 PS-30 的材料字在画面层，换词需重做材料字。PS-31 可逐块调相纸角度，换照要更新同幅所有块的取景。见[复做说明](materials-008.md)。
 - **导出**　按所需画幅调整块面和坐标。示例用 Node.js、可由 Node 加载的 Playwright 包和本机 Google Chrome 运行下方命令。一个 `article` 导出一张同名 JPEG，用新目录避免覆盖。也可使用其他排版工具交付同等成品。字形依赖本机字体，首辑使用宋体、苹方、Helvetica Neue、Baskerville、Snell Roundhand 等。替换字体后重新校对。
 - **验收**　按原文逐字核对标题、人名、数字和标点。全尺寸检查断字、字形缺失、边界、遮挡、二维码可扫性。缩到手机宽度看第一视觉是否成立。按需要交付图片和可编辑文件，说明未验证的项目。
 
@@ -143,6 +156,7 @@ node scripts/render.cjs assets/edition-04.html output/proof-04
 node scripts/render.cjs assets/edition-05.html output/proof-05
 node scripts/render.cjs assets/edition-06.html output/proof-06
 node scripts/render.cjs assets/edition-07.html output/proof-07
+node scripts/render.cjs assets/edition-08.html output/proof-08
 ```
 
 本机的 Playwright 来自 Codex 自带的 Node 运行环境。如默认 Node 找不到它，可直接在项目根目录使用以下命令，无需全局安装。

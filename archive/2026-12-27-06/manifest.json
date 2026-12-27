@@ -1,0 +1,305 @@
+{
+  "batch": "2026-12-27-06",
+  "items": [
+    {
+      "name": "1280px-Grapefruit_free.jpg",
+      "width": 1280,
+      "height": 1280,
+      "sha256": "068c3a66cdbd7cd95fc43be2f9eac35168a3584ba31d42c2277749bffa5b6abe",
+      "dhash": "e532e4b0cec8ccc0938b94218ca79e168d2c99b993e263863c3d1dff07fc13f1",
+      "id": "2026-12-27-06/01",
+      "source": "https://commons.wikimedia.org/wiki/File:Grapefruit_free.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-27"
+      ],
+      "reason": "Photos Public Domain，CC0 1.0。《酸调》的摄影素材，红心葡萄柚。采用来源页宽 1280 像素的全幅等比例缩小版。",
+      "file": "2026-12-27-06/originals/01.jpeg"
+    },
+    {
+      "name": "1280px-Jellyfish_in_the_Aquarium_(Unsplash).jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "895ce7df0d0e8b3008170fd91ea0e0271eb09ddb55313b6efb357d664de46853",
+      "dhash": "da48ec447c677c630c620e650ea03e206e046f086e0836901c000e0000800000",
+      "id": "2026-12-27-06/02",
+      "source": "https://commons.wikimedia.org/wiki/File:Jellyfish_in_the_Aquarium_%28Unsplash%29.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-27"
+      ],
+      "reason": "Elisha Terada，CC0 1.0。《海底有雨》的摄影素材，水族箱里的水母。采用来源页宽 1280 像素的全幅等比例缩小版。",
+      "file": "2026-12-27-06/originals/02.jpeg"
+    },
+    {
+      "name": "1280px-Minimalist_black_coffee_(Unsplash).jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "35e1c58e85b830941bbcbc0a5c5d551141059664008f0f94b449a101a6869aa4",
+      "dhash": "00000000000000000000000080008800881040180098009c0018000000000000",
+      "id": "2026-12-27-06/03",
+      "source": "https://commons.wikimedia.org/wiki/File:Minimalist_black_coffee_%28Unsplash%29.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-28"
+      ],
+      "reason": "Isaac Benhesed，CC0 1.0。《晨渡》的摄影素材，俯拍的黑咖啡。采用来源页宽 1280 像素的全幅等比例缩小版。",
+      "file": "2026-12-27-06/originals/03.jpeg"
+    },
+    {
+      "name": "1280px-Lauberger_&_Gloss_keyboard_in_black_and_white_(Unsplash).jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "fec9334cdc7735008e9b8b670bd83a1b6575c4458d461e99b9127d780a12ee3b",
+      "dhash": "0cc019c0273c271c544204298d2dbd29b9319f1bb1997078f278e23cc45cc80e",
+      "id": "2026-12-27-06/04",
+      "source": "https://commons.wikimedia.org/wiki/File:Lauberger_%26_Gloss_keyboard_in_black_and_white_%28Unsplash%29.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-28"
+      ],
+      "reason": "Lukas Budimaier，CC0 1.0。《休止一拍》的摄影素材，钢琴与弹琴的双手。采用来源页宽 1280 像素的全幅等比例缩小版。",
+      "file": "2026-12-27-06/originals/04.jpeg"
+    },
+    {
+      "name": "1280px-Hamburger_with_a_beer_(Unsplash).jpg",
+      "width": 1280,
+      "height": 1912,
+      "sha256": "3010926797b0e17c98104419d25e9524659fe7c3a918a72052b21d5e5d56ae46",
+      "dhash": "0e360e0613c30cdb0c7a4dde9ed877f8dd328dfc0fcf519a3f8c7c3806710fc9",
+      "id": "2026-12-27-06/05",
+      "source": "https://commons.wikimedia.org/wiki/File:Hamburger_with_a_beer_%28Unsplash%29.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-29"
+      ],
+      "reason": "Yanko Peyankov，CC0 1.0。《层层有味》的摄影素材，汉堡与啤酒。采用来源页宽 1280 像素的全幅等比例缩小版。",
+      "file": "2026-12-27-06/originals/05.jpeg"
+    },
+    {
+      "name": "1280px-Vintage_camera_lens_(Unsplash).jpg",
+      "width": 1280,
+      "height": 803,
+      "sha256": "0f16d34723d616216874e4a366f949b9f5d396a4c281e708b5e9db8cb1770a5b",
+      "dhash": "cad9c9d93188b20c687c0e588c38d8b4d973387c325c1a5c1acc089c073c0351",
+      "id": "2026-12-27-06/06",
+      "source": "https://commons.wikimedia.org/wiki/File:Vintage_camera_lens_%28Unsplash%29.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-29"
+      ],
+      "reason": "Nirzar Pangarkar，CC0 1.0。《光路》的摄影素材，复古相机与镜头。采用来源页宽 1280 像素的全幅等比例缩小版。",
+      "file": "2026-12-27-06/originals/06.jpeg"
+    },
+    {
+      "name": "1280px-Ball_of_orange_yarn_(Unsplash).jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "b474900e693200d6e21b45338dbeba61717bdfe4c5f056f8c1c8d590c48f88f4",
+      "dhash": "c986f138331a7b1f8e1d901f989f4c0fe41f325e505fcc7f63171c9f98e6ec38",
+      "id": "2026-12-27-06/07",
+      "source": "https://commons.wikimedia.org/wiki/File:Ball_of_orange_yarn_%28Unsplash%29.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-30"
+      ],
+      "reason": "Philip Estrada，CC0 1.0。《绕个圈》的摄影素材，一团橘红色毛线。采用来源页宽 1280 像素的全幅等比例缩小版。",
+      "file": "2026-12-27-06/originals/07.jpeg"
+    },
+    {
+      "name": "1280px-Drone_view_of_ocean_waves_(Unsplash).jpg",
+      "width": 1280,
+      "height": 1280,
+      "sha256": "b246aa58c0984777abfe5c76b69485a948ad1e0bb7debaa960ba88ae50c39942",
+      "dhash": "e780f980ec00f408e820ca006800e4207e00fa00fd803c42275be642b680d462",
+      "id": "2026-12-27-06/08",
+      "source": "https://commons.wikimedia.org/wiki/File:Drone_view_of_ocean_waves_%28Unsplash%29.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-30"
+      ],
+      "reason": "Caleb Jones，CC0 1.0。《潮汐来信》的摄影素材，航拍海浪与沙滩。采用来源页宽 1280 像素的全幅等比例缩小版。",
+      "file": "2026-12-27-06/originals/08.jpeg"
+    },
+    {
+      "name": "1280px-Oia,_Greece_(Unsplash).jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "caf18ffdbf54e09ab5216e34db555673eed91ab19f4e5f53fd1a1d46f4b11ab1",
+      "dhash": "00000000000000000000000080000048e10b03c8034c584c0048c60cc3076300",
+      "id": "2026-12-27-06/09",
+      "source": "https://commons.wikimedia.org/wiki/File:Oia%2C_Greece_%28Unsplash%29.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-31"
+      ],
+      "reason": "Chris Lawton，CC0 1.0。《望岛》的摄影素材，希腊伊亚的海湾。采用来源页宽 1280 像素的全幅等比例缩小版。",
+      "file": "2026-12-27-06/originals/09.jpeg"
+    },
+    {
+      "name": "1280px-Red_vintage_car_(Unsplash).jpg",
+      "width": 1280,
+      "height": 850,
+      "sha256": "99382e844ee5c5f8d02675d860c80682d1d38bf8a2b0d60e7360c6bfe4177642",
+      "dhash": "98cc1c895c58e2598f704ea44c649da493f09ba17c836311ac33a87006e03ca8",
+      "id": "2026-12-27-06/10",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_vintage_car_%28Unsplash%29.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-31"
+      ],
+      "reason": "Scott Webb，CC0 1.0。《兜风》的摄影素材，树荫里的红色老车。采用来源页宽 1280 像素的全幅等比例缩小版。",
+      "file": "2026-12-27-06/originals/10.jpeg"
+    },
+    {
+      "name": "groove.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "66c89b57a6b5808cc881ff8b8bc99be7f59603c01d673f329aab0d81aab49dbc",
+      "dhash": "7cd5520d1a652078027e00661306120f1a1b10670e66823d407820e35b5b1841",
+      "id": "2026-12-27-06/11",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-27"
+      ],
+      "reason": "异物同构 A《酸调》。果心和唱片的轴孔对齐。果肉的放射纹遇到黑胶的同心纹，右侧一根唱针把两半连成一首歌。参考原照用 AI 重绘后排字。",
+      "file": "2026-12-27-06/originals/11.png"
+    },
+    {
+      "name": "drift.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "3651a5b75e4e91af737edcfa9df55fdbcabd2b6da32bfdbe5fff5c8fe1f1a726",
+      "dhash": "20609f047e42ec21ce60fcc43cc8fb49d2cce45c8a2c4a8c2c8c9290b194a208",
+      "id": "2026-12-27-06/12",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-27"
+      ],
+      "reason": "异物同构 B《海底有雨》。伞骨沿水母的发光伞盖撑开。伞柄向下伸展，触须随水流向左，两个方向各自指向一种身份。参考原照用 AI 重绘后排字。",
+      "file": "2026-12-27-06/originals/12.png"
+    },
+    {
+      "name": "lake.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "bb8dbee749fd370ab3022c19d6805ed5f6181fcbb7816471302fe032793f4971",
+      "dhash": "0c032f1370e420f8837c8bcf938f9e8d888f019b01f7008fc03f266e260e2a14",
+      "id": "2026-12-27-06/13",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-28"
+      ],
+      "reason": "微缩造景 A《晨渡》。白杯沿围出一座湖。橙色小艇划开咖啡，身后两道金色波纹把船和液面接在一起。参考原照用 AI 重绘后排字。",
+      "file": "2026-12-27-06/originals/13.png"
+    },
+    {
+      "name": "keys.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "b06cc0318e6e06f165fcae44d7d5ed6a5b94ad88bdae42c9eb806e698bfcb2a8",
+      "dhash": "903092b496a886ea62a4d5415555d56ab0ead364d726d69685bf080f1e876c83",
+      "id": "2026-12-27-06/14",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-28"
+      ],
+      "reason": "微缩造景 B《休止一拍》。双手停在白键上，三个小工人抬起一根黑键。演奏暂停的一拍，成了他们的施工时间。参考原照用 AI 重绘后排字。",
+      "file": "2026-12-27-06/originals/14.png"
+    },
+    {
+      "name": "stack.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "6847530680f0ddb8eddf1e7187619c751f9676ae70ac5abee117bed327df72f5",
+      "dhash": "c348a164a91a19c5b3e226b1b8d2b9069a86b8e2ace6b1d238c2b3e615c08690",
+      "id": "2026-12-27-06/15",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-29"
+      ],
+      "reason": "悬浮拆解 A《层层有味》。从上层面包一路读到下层面包。左边的序号和右边的食材名，标出六层在汉堡里的位置。参考原照用 AI 重绘后排字。配方与部件均属创意示意。",
+      "file": "2026-12-27-06/originals/15.png"
+    },
+    {
+      "name": "focus.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "ef2c16e107a5741dc5d53c6e418aa380fffc93d5a770e9625fb0f911ba5fe3fb",
+      "dhash": "01903e58f86cd06c6819741c99181dc0078401b080e24816dd2cb3dac3e48d01",
+      "id": "2026-12-27-06/16",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-29"
+      ],
+      "reason": "悬浮拆解 B《光路》。视线从相机卡口出发，顺着斜轴穿过镜片、光圈和金属环，在末端遇到标题。参考原照用 AI 重绘后排字。配方与部件均属创意示意。",
+      "file": "2026-12-27-06/originals/16.png"
+    },
+    {
+      "name": "loop.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "6dbe85ba537ad2f547e9159ca30c71e0abaf59bc0ee622d4b0551f288ff7758e",
+      "dhash": "42ce630f3b2f560f8a0b0c0f2d233b2d348f6f1b9309691c80300c430e230604",
+      "id": "2026-12-27-06/17",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-30"
+      ],
+      "reason": "实物成字 A《绕个圈》。一根线从线团绕出来，接连写出两个小写 o，最后顺着 p 的长尾巴拐回来。参考原照用 AI 重绘后排字。",
+      "file": "2026-12-27-06/originals/17.png"
+    },
+    {
+      "name": "surf.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "d6f2fea226ebaa4ccdc11ce283dc314adabe522560a0ab0518c41c8f5b6e20ad",
+      "dhash": "055f1aa71aa774c228e4e6999618f6b43426c6c7799e98c91a43265bd4c616b2",
+      "id": "2026-12-27-06/18",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-30"
+      ],
+      "reason": "实物成字 B《潮汐来信》。把翻卷的浪花聚成 SEA。最下方的细浪、沙滩和散步的人，给这三个巨大的字母标出尺度。参考原照用 AI 重绘后排字。",
+      "file": "2026-12-27-06/originals/18.png"
+    },
+    {
+      "name": "horizon.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "e8e95c9cd4db3383307797492980b15982718b9f173001a74f03e61cd654304d",
+      "dhash": "38cc34ad15ab63430843284b0983210b0d8b298f298f0c8700832a2c2c2c2c24",
+      "id": "2026-12-27-06/19",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-31"
+      ],
+      "reason": "拼照成景 A《望岛》。九张白边相纸共用一条海岸线。人的背影留在最上面的一张里，目光越过接缝，落到远处的船上。同一张照片分块裁排，保留实拍细节。",
+      "file": "2026-12-27-06/originals/19.png"
+    },
+    {
+      "name": "drive.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "2f0d636b086108e3beeb614bf2dc8eccbe53ee01ae4b1a64f08b87b66d4cc212",
+      "dhash": "1ed4dad4d0d4999c796cc13a9d33bdbb33903184ca0cc810824ce0ecc0c2c005",
+      "id": "2026-12-27-06/20",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-31"
+      ],
+      "reason": "拼照成景 B《兜风》。十张黑边相纸顺着红色车身铺开。车窗框住侧脸，标题和两道红线接着车身向右上方走。同一张照片分块裁排，保留实拍细节。",
+      "file": "2026-12-27-06/originals/20.png"
+    }
+  ]
+}
