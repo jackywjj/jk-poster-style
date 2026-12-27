@@ -2,7 +2,7 @@
 
 [浏览线上 Demo](https://www.aifarmnote.com/jk-poster-style/)　｜　[关于我](https://www.aifarmnote.com/jk-poster-style/about.html)　｜　[使用指南](references/guide.md)　｜　[GitHub](https://github.com/jackywjj/jk-poster-style)
 
-从参考图学习可复用的海报构图，按风格编号制作新海报。[静态展厅](demo/index.html) 已收录 **21 种风格、42 张原创样张**。本地打开可查看原图并另存，通过网站访问可直接下载。样张中的品牌、活动、日期和日记是设计示例。
+从参考图学习可复用的海报构图，按风格编号制作新海报。[静态展厅](demo/index.html) 已收录 **26 种风格、52 张原创样张**。本地打开可查看原图并另存，通过网站访问可直接下载。样张中的品牌、活动、日期和日记是设计示例。
 
 ## 使用
 
@@ -12,8 +12,10 @@
 
 - 学习更新　`用 $jk-poster-style 跑海报工作流，吸收这批 PDF。列出写回的做法、可改进的旧风格和新构图候选。`
 - 穿字入白　`用 $jk-poster-style 的 PS-16 把这张照片做成 3∶4 海报。保留原来的视角和主体比例，从画面取色。让主体穿过大字进入留白，右上角保留完整原图小窗。`
-- 照片选型　`用 $jk-poster-style 看这张照片，先指出不可改动的细节，再从 PS-16 至 PS-21 选一个合适的构图。给出理由，保留原图，另做一张 3∶4 海报。`
+- 照片选型　`用 $jk-poster-style 看这张照片，先指出不可改动的细节，再从 PS-16 至 PS-26 选一个合适的构图。给出理由，保留原图，另做一张 3∶4 海报。`
 - 局部放大　`用 $jk-poster-style 的 PS-19 把这张机械表照片做成「摆轮」海报。原位放大摆轮，镜外转成黑白，保留原有刻度，不重绘表盘。`
+- 借影叙事　`用 $jk-poster-style 的 PS-23 做一张「成荫」海报。保留这株幼苗，让一棵大树的影子从茎与泥土相接的地方伸出去。允许改成俯视。`
+- 撕纸藏题　`用 $jk-poster-style 的 PS-26 处理这张乐手照片。保留原照人物和乐器，只在头顶的墙面撕开斜口，露出「即兴」两个字。`
 - 制作单张　`用 $jk-poster-style 的 PS-04 做一张 1080 × 1440 诗会海报，主题「雨」，9 月 18 日晚七点，松林书屋。导出 JPG 和可改文字的源稿。`
 - 制作系列　`用 $jk-poster-style 的 PS-10 做两张 3∶4 器物图录，一张展示六件茶具，一张放大其中的茶壶，题栏和日期位置不变。`
 - 随形题注　`用 $jk-poster-style 的 PS-11 做一张 3∶4 的《听潮》海报。放大一枚海螺，顺着螺壳外沿留白排题，标出螺塔和壳口，保留可编辑文字。`
@@ -25,7 +27,7 @@
 
 ## 照片转海报
 
-按[八步流程](references/photo-posters.md)观察原照，用[六种摄影构图](references/photo-posters.md#六种摄影构图怎么选)判断题名、边框、局部与光线怎样参与画面，按[十段式提示词](references/workflow.md#十段式提示词)写清保护项与验收条件。原图小窗按需加入，使用 [Node.js 工具](scripts/embed_original.cjs)从原始照片等比缩放，另存新 PNG。先排字，再嵌原照，二维码最后贴。运行环境、保护区和选位见[原图小窗](references/guide.md#原图小窗)。
+按[八步流程](references/photo-posters.md)观察原照，用[十一种摄影构图](references/photo-posters.md#摄影构图怎么选)判断该保留哪些实拍细节，是否适合加入内景、投影、线稿或动作轨迹，按[十段式提示词](references/workflow.md#十段式提示词)写清保护项与验收条件。原图小窗按需加入，使用 [Node.js 工具](scripts/embed_original.cjs)从原始照片等比缩放，另存新 PNG。先排字，再嵌原照，二维码最后贴。运行环境、保护区和选位见[原图小窗](references/guide.md#原图小窗)。
 
 ```bash
 node scripts/embed_original.cjs poster.png photo.jpg -o poster-proof.png --corner tr --width 16
@@ -104,7 +106,21 @@ python3 scripts/embed_qr.py poster.png signup.png map.png -o poster-final.png --
 
 [第六辑底稿](assets/edition-06.html) 可离线改字、换图。PS-17 的大字由 SVG 轮廓构成。PS-17、PS-19、PS-20 直接排用摄影素材，PS-18 依据原照重绘，PS-21 由单张照片模拟光线变化。见[构图选择](references/guide.md#第六辑--照片转海报)和[摄影来源与复做](references/materials-006.md)。
 
+## 第七辑 · 摄影创意
+
+| 风格 | 选用时机 | 原创样张 |
+| --- | --- | --- |
+| PS-22 轮廓双曝 | 主体轮廓里能放入一个与它有关的场景 | [原野](demo/posters/ps-22-a.jpg) · [弦外](demo/posters/ps-22-b.jpg) |
+| PS-23 借影叙事 | 想用另一种形象的影子表现愿望或成长 | [远行](demo/posters/ps-23-a.jpg) · [成荫](demo/posters/ps-23-b.jpg) |
+| PS-24 半图半绘 | 一件物体从摄影过渡到手绘或结构图 | [翅脉](demo/posters/ps-24-a.jpg) · [车身手稿](demo/posters/ps-24-b.jpg) |
+| PS-25 动作叠印 | 用位移或旋转呈现连续的动作 | [腾空](demo/posters/ps-25-a.jpg) · [振羽](demo/posters/ps-25-b.jpg) |
+| PS-26 撕纸藏题 | 保留真实照片，让题名从纸张裂口里露出 | [冰隙](demo/posters/ps-26-a.jpg) · [即兴](demo/posters/ps-26-b.jpg) |
+
+[第七辑底稿](assets/edition-07.html) 将文字和画面分开。PS-22 至 PS-25 的八张样张参考原照用 AI 重绘，河谷、剧场、投影和动作轨迹是创意演绎。PS-26 直接用原照裁排，裂口与标题可独立调整。见[选型与校稿](references/guide.md#第七辑--摄影创意)和[摄影来源与复做](references/materials-007.md)。
+
 ## 学习记录
+
+[006 · 五种摄影创意](references/study-006.md)　用两种题材分别验证轮廓内的第二景、影子的含义、图绘接缝、动作轨迹和裂口内的题名，收录为 PS-22 至 PS-26。[批次 2026-12-27-05](archive/2026-12-27-05/manifest.json) 记录十张原照和十张确认稿。
 
 [005 · 五种摄影构图](references/study-005.md)　用海岸与街景、鲸与航天飞机、眼睛与表盘、公路与泳池、山与桥验证 PS-17 至 PS-21。[批次 2026-12-27-04](archive/2026-12-27-04/manifest.json) 记录十张原照与十张确认稿的对应关系。
 

@@ -1,0 +1,305 @@
+{
+  "batch": "2026-12-27-05",
+  "items": [
+    {
+      "name": "1280px-A_bull_bison_in_Lower_Geyser_Basin_(29851704937).jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "3e17d29255c81cbe73cb6e030fa955055ba0aeca90b6ae206cb30c6b187f2f02",
+      "dhash": "45cd94cc9bce69ae7f6aa0d040e48c6c86e849a09980030001408cc0cac06658",
+      "id": "2026-12-27-05/01",
+      "source": "https://commons.wikimedia.org/wiki/File:A_bull_bison_in_Lower_Geyser_Basin_%2829851704937%29.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-22"
+      ],
+      "reason": "NPS / Jacob W. Frank，美国国家公园管理局 · 美国公有领域。《原野》的摄影素材，黄石的美洲野牛。采用来源页的 1280 像素宽全幅缩小版。",
+      "file": "2026-12-27-05/originals/01.jpeg"
+    },
+    {
+      "name": "1280px-Einstein's_Instrument_(Unsplash).jpg",
+      "width": 1280,
+      "height": 1920,
+      "sha256": "69f7cecd7e2c41d80a1af5f5ff7c3f055913d30e1c8c9cdbbd0ba7dcf72dbc12",
+      "dhash": "2f886f886f820f82178a471a475a2eca4eda3ed2de82e48a750af808f808f008",
+      "id": "2026-12-27-05/02",
+      "source": "https://commons.wikimedia.org/wiki/File:Einstein%27s_Instrument_%28Unsplash%29.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-22"
+      ],
+      "reason": "Johanna Vogt，CC0 1.0。《弦外》的摄影素材，弦乐器的琴腰。采用来源页的 1280 像素宽全幅缩小版。",
+      "file": "2026-12-27-05/originals/02.jpeg"
+    },
+    {
+      "name": "Paper_Dart.jpg",
+      "width": 958,
+      "height": 571,
+      "sha256": "078f6014ff0e3cc5ce17f47aaee7e2b12b218e2f234ce4b238e8c72a139d2f0c",
+      "dhash": "5322792988b16b2469a44ac4d28ef5886d20c94a5b4eda69c6699b93bb33f8a5",
+      "id": "2026-12-27-05/03",
+      "source": "https://commons.wikimedia.org/wiki/File:Paper_Dart.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-23"
+      ],
+      "reason": "WikiMan4742，CC0 1.0。《远行》的摄影素材，四架折纸飞机。",
+      "file": "2026-12-27-05/originals/03.jpeg"
+    },
+    {
+      "name": "1280px-Mangrove_young_plant.jpg",
+      "width": 1280,
+      "height": 945,
+      "sha256": "0aff353da3cfd3c2157a60d51d5643732cea12798d3532c28a1341f22ef7eeea",
+      "dhash": "400c000e0615261c96a4643a241ab72125440cc42b3044e06e4a29824760665a",
+      "id": "2026-12-27-05/04",
+      "source": "https://commons.wikimedia.org/wiki/File:Mangrove_young_plant.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-23"
+      ],
+      "reason": "Wilfredor / Wilfredo R. Rodríguez H.，CC0 1.0。《成荫》的摄影素材，泥地上的红树幼苗。采用来源页的 1280 像素宽全幅缩小版。",
+      "file": "2026-12-27-05/originals/04.jpeg"
+    },
+    {
+      "name": "Orange_butterfly_on_violet_flowers_(Unsplash).jpg",
+      "width": 4928,
+      "height": 3264,
+      "sha256": "c628b544b7a8bb5a000bb96e24ff325aa7fae61deb591162403000f2684b070a",
+      "dhash": "398f198793e703a293b9c998cde0cbb3ceb8ce1c9c1cdc34db3edb0ede1ed63c",
+      "id": "2026-12-27-05/05",
+      "source": "https://commons.wikimedia.org/wiki/File:Orange_butterfly_on_violet_flowers_%28Unsplash%29.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-24"
+      ],
+      "reason": "Dominik Scythe，CC0 1.0。《翅脉》的摄影素材，停在紫花上的橙蝶。",
+      "file": "2026-12-27-05/originals/05.jpeg"
+    },
+    {
+      "name": "1280px-São_Paulo_vintage_VW_van_(Unsplash).jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "4a3acbfd8aaec43e18a7d573af68796841209d6a6c6075cfdb4132587d8c1f87",
+      "dhash": "9b16e12e7e1f3f0127e855601d60177007600e302ec12cd3ed1b037f0df00d80",
+      "id": "2026-12-27-05/06",
+      "source": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_vintage_VW_van_%28Unsplash%29.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-24"
+      ],
+      "reason": "Francis Farago，CC0 1.0。《车身手稿》的摄影素材，圣保罗的老巴士。采用来源页的 1280 像素宽全幅缩小版。",
+      "file": "2026-12-27-05/originals/06.jpeg"
+    },
+    {
+      "name": "1280px-Skateboard_Tricks_(Unsplash).jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "7f5d0e6de5b9e6d96b51f4cd842a98bd9528cb5212353523337aec6767d2f0ae",
+      "dhash": "ebe7e8c7e9ede9e5e5b6e633a478e592e693c351db11dc98c800ca00c900cc00",
+      "id": "2026-12-27-05/07",
+      "source": "https://commons.wikimedia.org/wiki/File:Skateboard_Tricks_%28Unsplash%29.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-25"
+      ],
+      "reason": "Hector Bermudez，CC0 1.0。《腾空》的摄影素材，台阶上的滑板手。采用来源页的 1280 像素宽全幅缩小版。",
+      "file": "2026-12-27-05/originals/07.jpeg"
+    },
+    {
+      "name": "1280px-Calypte_anna_in-flight.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "df27c4a78efe30f44fd7cc3ddbd9a7c593efe3760109b5889c7b1f80d30fb254",
+      "dhash": "107319771ce795af91ce90ceb0ce334e346630276067e07779776c77cc779773",
+      "id": "2026-12-27-05/08",
+      "source": "https://commons.wikimedia.org/wiki/File:Calypte_anna_in-flight.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-25"
+      ],
+      "reason": "MesoComet，CC0 1.0。《振羽》的摄影素材，悬停的安氏蜂鸟。采用来源页的 1280 像素宽全幅缩小版。",
+      "file": "2026-12-27-05/originals/08.jpeg"
+    },
+    {
+      "name": "1920px-High_ice_blue_iceberg_(Unsplash).jpg",
+      "width": 1920,
+      "height": 1280,
+      "sha256": "65e1c28750227dcbbec83574cb968b759bc8b199a7dc7cab6021e13aade5f2bf",
+      "dhash": "52715a616a2249208e911363b8dd44cd29e52ca438bf2aa5b644406d0ca07d98",
+      "id": "2026-12-27-05/09",
+      "source": "https://commons.wikimedia.org/wiki/File:High_ice_blue_iceberg_%28Unsplash%29.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-26"
+      ],
+      "reason": "Jesse Orrico，CC0 1.0。《冰隙》的摄影素材，冰壁前的白帆船。采用来源页的 1920 像素宽全幅缩小版。",
+      "file": "2026-12-27-05/originals/09.jpeg"
+    },
+    {
+      "name": "1920px-Elegant_saxophone_player_(Unsplash).jpg",
+      "width": 1920,
+      "height": 2409,
+      "sha256": "a3450db3e2da48be5e2ff7bdded4b8f4a19ff5858b0ed1b76cece50abda978b0",
+      "dhash": "2430a33186349631b6013d24a494b12382e6c0f94698a658265c669c069ca49c",
+      "id": "2026-12-27-05/10",
+      "source": "https://commons.wikimedia.org/wiki/File:Elegant_saxophone_player_%28Unsplash%29.jpg",
+      "role": "样张摄影原照",
+      "styles": [
+        "PS-26"
+      ],
+      "reason": "Zachary Nelson，CC0 1.0。《即兴》的摄影素材，砖墙前的萨克斯手。采用来源页的 1920 像素宽全幅缩小版。",
+      "file": "2026-12-27-05/originals/10.jpeg"
+    },
+    {
+      "name": "prairie.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "7a716a9bdd89beb029523ec5f95d2510f7731f18bd316c0cb138563b575b0b2e",
+      "dhash": "495835a732a72b5cc01b200b78053c0b301b56745a6f279f016c096005300410",
+      "id": "2026-12-27-05/11",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-22"
+      ],
+      "reason": "第七辑《原野》确认稿，轮廓双曝。对应本批原照 01。背脊化成山脊，河道顺着身体流过去。牛角、眼睛和腿部仍保留毛皮与骨骼的轮廓。依据单张原照用 AI 重绘后排字。",
+      "file": "2026-12-27-05/originals/11.png"
+    },
+    {
+      "name": "strings.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "60e927a026b90783ab8da4c53aa165389aac505de428d8c832ed3ad0ab03310c",
+      "dhash": "6fda6de26de2cccacf32cedcce520eca5ed238f29e82968a772add0ade0ada58",
+      "id": "2026-12-27-05/12",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-22"
+      ],
+      "reason": "第七辑《弦外》确认稿，轮廓双曝。对应本批原照 02。音孔留黑，暖光只落在木质面板上。琴腰的弧线一路接到剧场里，像听见声音在楼座间回旋。依据单张原照用 AI 重绘后排字。",
+      "file": "2026-12-27-05/originals/12.png"
+    },
+    {
+      "name": "flight.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "5f782da6ad7fb8752e0715f67119a30153af60ba8674c5aed9bb7c476abf9dfe",
+      "dhash": "c9d2d58dc5492f52f4b2e5353a6802f0d130e31806ce0e32d6c9e9064adc4a89",
+      "id": "2026-12-27-05/13",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-23"
+      ],
+      "reason": "第七辑《远行》确认稿，借影叙事。对应本批原照 03。选原照最右边的蓝色纸飞机。它和影子同向，折起的纸尾刚好接到客机的机头。依据单张原照用 AI 重绘后排字。",
+      "file": "2026-12-27-05/originals/13.png"
+    },
+    {
+      "name": "tree.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "0ec3712b3bd5bebeb0e3c3f402bfdda1803a580249300def9139a69298600929",
+      "dhash": "f19e80c71f1b52a71b34395b4ed1ccd94c8ce921a3486613873327378263c632",
+      "id": "2026-12-27-05/14",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-23"
+      ],
+      "reason": "第七辑《成荫》确认稿，借影叙事。对应本批原照 04。改用俯视角度，让树影从幼苗扎根的地方长出来。先看到一顶大树冠，再发现土里只有一株幼苗。依据单张原照用 AI 重绘后排字。",
+      "file": "2026-12-27-05/originals/14.png"
+    },
+    {
+      "name": "vein.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "1d1213be97ca6a5590eb5090210faf805c8642f01e46ac63332db3f37ed1f013",
+      "dhash": "c6cbc6c1cf78cfd8875c063687e39aee70ffe0bbeccfc86fd8dfb8fe84f3d2c3",
+      "id": "2026-12-27-05/15",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-24"
+      ],
+      "reason": "第七辑《翅脉》确认稿，半图半绘。对应本批原照 05。分界线穿过翅面和花托。左边保留橙黑斑纹与花瓣的质感，右边用排线把它们接成博物画。依据单张原照用 AI 重绘后排字。",
+      "file": "2026-12-27-05/originals/15.png"
+    },
+    {
+      "name": "van.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "5f14ed1d67ec6c92394e687a2dde2eec6cb955f2fe8b0c53869bec300a3feab0",
+      "dhash": "288989629756a9b2504b7e90ea92ea2ecc26dcac9acc1701aa5aaa6a11028002",
+      "id": "2026-12-27-05/16",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-24"
+      ],
+      "reason": "第七辑《车身手稿》确认稿，半图半绘。对应本批原照 06。沿车门斜切，车顶、窗框与腰线从旧漆过渡到白色线稿。前半讲车的使用痕迹，后半讲它的结构。依据单张原照用 AI 重绘后排字。",
+      "file": "2026-12-27-05/originals/16.png"
+    },
+    {
+      "name": "glide.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "5b67e4557da0d9216733ebc27fcfc435bc697858f79c700a4d51ca95ab764eec",
+      "dhash": "26803f642c5a81b6466d4edb0b6f4b358dffb65b326e22b725be19914e730c63",
+      "id": "2026-12-27-05/17",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-25"
+      ],
+      "reason": "第七辑《腾空》确认稿，动作叠印。对应本批原照 07。取中间离地的滑手。用三道错开的色影同时追踪身体和板，手臂与板面把视线引向同一个方向。依据单张原照用 AI 重绘后排字。",
+      "file": "2026-12-27-05/originals/17.png"
+    },
+    {
+      "name": "pulse.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "fcb93359118dc74e8f3571481ed73325353586af0ac8786183fb433dc287ba92",
+      "dhash": "9068d2f2d3f40be171e23980598058502c20042002140a5ca2a4caa8d8a892b4",
+      "id": "2026-12-27-05/18",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-25"
+      ],
+      "reason": "第七辑《振羽》确认稿，动作叠印。对应本批原照 08。喙和躯干静止，翅膀以同一个肩点为轴展开。把滑板的横向位移换成扇形旋转。依据单张原照用 AI 重绘后排字。",
+      "file": "2026-12-27-05/originals/18.png"
+    },
+    {
+      "name": "floe.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "d9120e5ea199cbeb6624d232824d80b231979e4e4b79e654c4a19b447e973152",
+      "dhash": "c34d7b26334bd480d110ed18c589d5a91b1ffb1b98299122cb0d9207e839ad50",
+      "id": "2026-12-27-05/19",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-26"
+      ],
+      "reason": "第七辑《冰隙》确认稿，撕纸藏题。对应本批原照 09。纸层沿冰壁横向裂开，露出深蓝底和细衬线字。看一眼下方的小帆船，就知道冰壁有多高。原照裁排，纸边与题字单独绘制。",
+      "file": "2026-12-27-05/originals/19.png"
+    },
+    {
+      "name": "riff.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "087de71cdd33f5e1c693319f0312a75009a6035693696be1c4d5c8f56ed47090",
+      "dhash": "2730a42040322c9324b32ebb2ae67f0182f3c0f9c6d82e4a4e4e449e449ca49c",
+      "id": "2026-12-27-05/20",
+      "source": "attachment",
+      "role": "本项目原创样张",
+      "styles": [
+        "PS-26"
+      ],
+      "reason": "第七辑《即兴》确认稿，撕纸藏题。对应本批原照 10。沿砖墙斜撕一道口子，让重黑体跟着节拍向上抬。裂口落在头顶上方，脸、手指和乐器全部保留。原照裁排，纸边与题字单独绘制。",
+      "file": "2026-12-27-05/originals/20.png"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # 第六辑 · 摄影来源与复做
 
-[制图指南](guide.md#第六辑--照片转海报) · [摄影选型](photo-posters.md#六种摄影构图怎么选) · [逐图拆解](study-005.md) · [排字底稿](../assets/edition-06.html) · [批次清单](../archive/2026-12-27-04/manifest.json)
+[制图指南](guide.md#第六辑--照片转海报) · [摄影选型](photo-posters.md#摄影构图怎么选) · [逐图拆解](study-005.md) · [排字底稿](../assets/edition-06.html) · [批次清单](../archive/2026-12-27-04/manifest.json)
 
 每张成稿 1086 × 1448 px。下列尺寸指实际采用的摄影文件，宽 1920 px 的四张为来源页的全幅等比例缩小版。署名与[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)或公有领域标注见各来源页。表盘上的标识来自原照。
 

@@ -11,7 +11,7 @@ button,a { color:inherit; font:inherit; border:0; background:none; padding:0; te
 button:focus-visible,a:focus-visible { outline:2px solid var(--accent); outline-offset:3px }
 header,.intro,.toolbar,.label,footer,.pager { display:flex; align-items:center; justify-content:space-between }
 header { min-height:82px; border-bottom:1px solid var(--line) }
-.brand,.with-icon,.sizes,nav { display:flex; align-items:center; gap:10px }
+.brand,.with-icon,.sizes { display:flex; align-items:center; gap:10px }
 .brand { font-size:21px; font-weight:600; letter-spacing:-.045em }
 .icon { width:20px; height:20px; stroke:currentColor; fill:none; stroke-width:1.65 }
 .links { display:flex; align-items:center; gap:28px; font-size:14px; font-weight:500 }
@@ -23,8 +23,9 @@ h1,h2 { margin:0; font:600 clamp(46px,4.65vw,78px)/1.15 var(--song); letter-spac
 h1 span { display:inline-block; margin-left:-.17em; color:var(--accent); font:400 .94em/1 "Snell Roundhand","URW Chancery L","Brush Script MT",cursive; letter-spacing:-.04em; transform:translateY(.18em) rotate(-10deg) }
 .count { font-size:14px; color:var(--muted); letter-spacing:.035em; font-variant-numeric:tabular-nums }
 .toolbar { margin-bottom:24px; border-bottom:1px solid var(--line); gap:14px }
-nav { flex:1; justify-content:space-between; gap:0 8px; flex-wrap:wrap }
-nav button { position:relative; min-height:54px; color:var(--muted); white-space:nowrap }
+nav { display:grid; flex:1; grid-template-columns:repeat(14,max-content); justify-content:space-between; gap:0 8px; max-width:1480px }
+nav button { position:relative; min-height:42px; color:var(--muted); white-space:nowrap }
+nav button:first-child { grid-row:span 2; align-self:center }
 nav button[aria-pressed=true],nav button:hover { color:var(--ink) }
 nav button[aria-pressed=true] { font-weight:600 }
 nav button[aria-pressed=true]::after { content:""; position:absolute; inset:auto 0 -1px; height:2px; background:currentColor }
@@ -67,13 +68,9 @@ blockquote { margin:12px 0 0; background:var(--mat); padding:15px 20px; line-hei
 @media (hover:hover) and (prefers-reduced-motion:no-preference) {
   .card:hover img { transform:translateY(-3px) scale(1.025) }
 }
-@media (max-width:1759px) {
-  nav { display:grid; grid-template-columns:repeat(11,max-content); max-width:1200px }
-  nav button { min-height:42px }
-}
-@media (min-width:640px) and (max-width:920px) {
-  nav { grid-template-columns:repeat(8,max-content) }
-  nav button:first-child { grid-row:span 3; align-self:center }
+@media (max-width:1159px) {
+  nav { grid-template-columns:repeat(9,max-content) }
+  nav button:first-child { grid-row:auto }
 }
 @media (max-width:1120px) {
   #grid { grid-template-columns:repeat(4,minmax(0,1fr)) }

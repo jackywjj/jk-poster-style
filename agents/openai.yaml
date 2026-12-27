@@ -1,4 +1,4 @@
 interface:
   display_name: "Jacky的海报设计工坊"
-  short_description: "从参考学习海报设计，按 21 种风格制作海报，支持照片转海报、原图小窗和贴码"
+  short_description: "从参考学习海报设计，按 26 种风格制作海报，支持照片转海报、原图小窗和贴码"
   default_prompt: "用 $jk-poster-style 运行海报工作流，查重并拆解这组参考，把可复用的方法写回 Skill，列出值得试做的新构图。"

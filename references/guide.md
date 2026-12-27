@@ -103,7 +103,19 @@
 | PS-20 透视落字 · 公路旅行、运动、建筑空间 | 沿路沿、泳道等同平面的参考线定出近边和远边，把整行字投到四边形内。 | [A 字随路远《漫游》](../demo/posters/ps-20-a.jpg)／[B 池底题名《潜泳》](../demo/posters/ps-20-b.jpg) | 字随平面收拢，近端不越界，远端笔画不粘连。避开反光与实景标志。 |
 | PS-21 时光切片 · 地标建筑、自然风光、时间主题 | 用同一视角的景物贯穿各片，只在分界处切换光色。片数和斜率服从山脊、桥面等主线。 | [A 云海七刻《破晓》](../demo/posters/ps-21-a.jpg)／[B 斜切暮色《入夜》](../demo/posters/ps-21-b.jpg) | 跨缝主结构连续，不重复主体。区分真实多时段摄影和单照模拟。 |
 
-[六种摄影构图怎么选](photo-posters.md#六种摄影构图怎么选) · [逐图拆解与入库记录](study-005.md) · [摄影来源与复做](materials-006.md) · [第六批清单](../archive/2026-12-27-04/manifest.json)
+[摄影构图怎么选](photo-posters.md#摄影构图怎么选) · [逐图拆解与入库记录](study-005.md) · [摄影来源与复做](materials-006.md) · [第六批清单](../archive/2026-12-27-04/manifest.json)
+
+## 第七辑 · 摄影创意
+
+| 编号与适用条件 | 构图和制作方法 | 两种实例 | 防止走样 |
+| --- | --- | --- | --- |
+| PS-22 轮廓双曝 · 自然保护、器乐演出、人物传记 | 先留出眼睛、孔洞等识别点，再把第二景限制在主体内。用山脊或楼座的弧线回应外轮廓。 | [A 背脊藏山《原野》](../demo/posters/ps-22-a.jpg)／[B 琴身藏剧场《弦外》](../demo/posters/ps-22-b.jpg) | 缩小能认出主体，放大能读出内景。避免用纹理盖满面部。 |
+| PS-23 借影叙事 · 成长教育、公益广告、品牌海报 | 先定主体的落点和受光面，再将能讲出另一层意思的形象投到同一平面上。 | [A 纸飞机的远方《远行》](../demo/posters/ps-23-a.jpg)／[B 幼苗投树影《成荫》](../demo/posters/ps-23-b.jpg) | 从接点能追到整道影子。让地面纹理透出来，避免影子看起来像另一个实物。 |
+| PS-24 半图半绘 · 博物图志、产品结构、工艺展示 | 沿同一视角将主体分成两部分，保留一侧的摄影质感，另一侧用线描接续结构。 | [A 蝶翼接博物画《翅脉》](../demo/posters/ps-24-a.jpg)／[B 巴士接蓝图《车身手稿》](../demo/posters/ps-24-b.jpg) | 跨界检查两处以上连续线，比例、方向一致。避免并列两件完整物体。 |
+| PS-25 动作叠印 · 体育赛事、舞蹈、动物观察 | 保留清晰主像。整身运动按方向错开轮廓，局部动作让色影围绕固定关节转动。 | [A 横向连影《腾空》](../demo/posters/ps-25-a.jpg)／[B 扇形振翅《振羽》](../demo/posters/ps-25-b.jpg) | 缩成灰度仍能读出轨迹。查手脚、器械和转轴，单照模拟须说明。 |
+| PS-26 撕纸藏题 · 音乐演出、旅行摄影、杂志封面 | 把一张连续的照片放在上层，沿背景撕开缺口。下层排题，按最窄处调整字高和倾角。 | [A 冰壁裂口《冰隙》](../demo/posters/ps-26-a.jpg)／[B 斜撕露题《即兴》](../demo/posters/ps-26-b.jpg) | 跨裂口核对两侧比例，纸边不遮字和主体。仅在外围加撕边属于材质处理。 |
+
+[摄影构图怎么选](photo-posters.md#摄影构图怎么选) · [逐图拆解与入库记录](study-006.md) · [摄影来源与复做](materials-007.md) · [第七批清单](../archive/2026-12-27-05/manifest.json)
 
 ## 照片转海报
 
@@ -119,6 +131,7 @@
 - **第四辑源稿**　复制 [edition-04.html](../assets/edition-04.html) 与相邻的 `edition-04/` 目录。PS-12 的字阵由[排字脚本](../scripts/typeset-04.cjs)生成。PS-13 至 PS-15 的六张无字底图可以换图后单独改字。大批量改字前看[复做说明](materials-004.md)，避免重新排字覆盖手工改稿。
 - **第五辑源稿**　复制 [edition-05.html](../assets/edition-05.html) 与相邻的 `edition-05/` 目录。两张短诗均可改。《BLOOM》的字形与遮挡范围可调，《TIME》的大字已包含在主图中。换图时按[复做说明](materials-005.md)替换小窗，避免旧照片跟着底稿进入成品。
 - **第六辑源稿**　复制 [edition-06.html](../assets/edition-06.html) 与相邻的 `edition-06/` 目录。PS-17 改主标题要换 SVG 字形，PS-19 换图要同时换底图和镜内图，PS-20 须按新透视重定四角。PS-18 和 PS-21 已分离画面与题字。参数及替换步骤见[复做说明](materials-006.md)。
+- **第七辑源稿**　复制 [edition-07.html](../assets/edition-07.html) 与相邻的 `edition-07/` 目录。十张均可重排文字。PS-22 至 PS-25 需在画面层处理内景、投影、线稿或色影。PS-26 可在 SVG 中调整纸边和题字。具体见[复做说明](materials-007.md)。
 - **导出**　按所需画幅调整块面和坐标。示例用 Node.js、可由 Node 加载的 Playwright 包和本机 Google Chrome 运行下方命令。一个 `article` 导出一张同名 JPEG，用新目录避免覆盖。也可使用其他排版工具交付同等成品。字形依赖本机字体，首辑使用宋体、苹方、Helvetica Neue、Baskerville、Snell Roundhand 等。替换字体后重新校对。
 - **验收**　按原文逐字核对标题、人名、数字和标点。全尺寸检查断字、字形缺失、边界、遮挡、二维码可扫性。缩到手机宽度看第一视觉是否成立。按需要交付图片和可编辑文件，说明未验证的项目。
 
@@ -128,6 +141,8 @@ node scripts/render.cjs assets/edition-02.html output/proof-02
 node scripts/render.cjs assets/edition-03.html output/proof-03
 node scripts/render.cjs assets/edition-04.html output/proof-04
 node scripts/render.cjs assets/edition-05.html output/proof-05
+node scripts/render.cjs assets/edition-06.html output/proof-06
+node scripts/render.cjs assets/edition-07.html output/proof-07
 ```
 
 本机的 Playwright 来自 Codex 自带的 Node 运行环境。如默认 Node 找不到它，可直接在项目根目录使用以下命令，无需全局安装。
