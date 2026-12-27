@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>第六辑 · 照片转海报 · PS-17 至 PS-21</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0;background:#cecac2}
+article {position:relative;isolation:isolate;width:1086px;height:1448px;margin:0 auto 32px;overflow:hidden;font-family:"Helvetica Neue","PingFang SC",sans-serif}
+article img {display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+article>svg {position:absolute;inset:0;width:100%;height:100%;fill:currentColor}
+.cn {font-family:"Songti SC",serif}
+.en {font-family:"Bodoni 72",Didot,serif}
+.sans {font-family:"Helvetica Neue","PingFang SC",sans-serif}
+.mono {font-family:"SF Mono",Menlo,monospace}
+#ps-18-a {color:#0e2b43}
+#ps-18-b {color:#fff5dd}
+.lens {background:#141517;color:#f8f6e5}
+.lens img {width:var(--w);height:auto;left:var(--x);top:var(--y);transform-origin:calc(var(--cx) - var(--x)) calc(var(--cy) - var(--y))}
+.lens .base {filter:grayscale(1) contrast(1.09) brightness(.74)}
+.lens .zoom {position:absolute;inset:0;clip-path:circle(var(--r) at var(--cx) var(--cy))}
+.lens .zoom img {transform:scale(var(--zoom))}
+.lens .shade {position:absolute;inset:0;background:linear-gradient(0deg,#080906ed 0%,#080905aa 14%,transparent 42%,transparent 84%,#0009)}
+#ps-19-a {--x:-30px;--y:-18px;--w:1140px;--cx:404px;--cy:534px;--r:222px;--zoom:2.85}
+#ps-21-a {color:#fff4dc}
+
+#ps-19-b {--x:-78.125px;--y:455px;--w:1214.125px;--cx:741px;--cy:1115px;--r:245px;--zoom:2.30;color:#182433;background:#e2e8e9}
+#ps-19-b .base {filter:grayscale(1) contrast(1.14) brightness(.80);height:auto;mix-blend-mode:multiply}
+#ps-19-b .zoom img {filter:saturate(1.4) brightness(1.16)}
+#ps-20-a {color:#1a2427}
+#ps-20-b {color:#033354}
+.paint {position:absolute;left:0;top:0;width:1000px;height:650px;transform-origin:0 0;mix-blend-mode:screen}
+.paint svg {width:100%;height:100%;fill:currentColor;font:800px Impact,"Arial Black",sans-serif;letter-spacing:-9px}
+#ps-20-a .paint {color:#ffcd42;opacity:.91}
+#ps-20-b .paint {color:#91fffc;opacity:.88}
+
+#ps-17-a {background:#fcf5df;color:#003d48}
+#ps-17-b {background:#d9fb35;color:#151e22}
+#ps-20-b .paint {mix-blend-mode:normal}
+#ps-20-b .paint svg {fill:url(#lagoon)}
+
+</style>
+
+<!-- PS-17 字中藏景 · 潮线 -->
+<article id="ps-17-a">
+  <svg viewBox="0 0 1086 1448" aria-label="WAVE · 潮线">
+    <defs>
+      <clipPath id="wave-type">
+        <!-- W / A -->
+        <path d="M47 169H207L224 461L279 169H402L454 461L473 169H619L530 692H384L336 450L290 692H142Z"/>
+        <path clip-rule="evenodd" d="M567 692L689 169H912L1040 692H872L858 612H738L723 692ZM752 499H843L799 267Z"/>
+        <!-- V / E -->
+        <path d="M46 708H239L313 1083L382 708H567L416 1243H202Z"/>
+        <path d="M582 708H1038V846H757V906H997V1037H757V1107H1038V1243H582Z"/>
+      </clipPath>
+    </defs>
+    <g clip-path="url(#wave-type)">
+      <image href="edition-06/ps-17-a.png" width="1086" height="1448" preserveAspectRatio="xMidYMid slice"/>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M50 127H1037 M50 1287H1037"/>
+      <path stroke-width="6" d="M465 80q19 -20 38 0t38 0t38 0t38 0"/>
+    </g>
+    <text x="52" y="98" font-size="54" class="cn" letter-spacing="19" font-weight="700">潮线</text>
+    <text text-anchor="end" x="1035" y="93" font-size="25" font-weight="500" letter-spacing="5">BÚZIOS, BRAZIL</text>
+    <text x="51" y="1368" font-size="34" class="cn" letter-spacing="2">海在沙上写了一行，又擦掉一行。</text>
+    <text x="1038" y="1368" text-anchor="end" class="en" font-size="45" font-style="italic">Atlantic Ocean</text>
+  </svg>
+</article>
+
+<!-- PS-17 字中藏景 · 夜行 -->
+<article id="ps-17-b">
+  <svg viewBox="0 0 1086 1448" aria-label="TOKYO · 夜行">
+    <defs>
+      <clipPath id="tokyo-type">
+        <!-- TO -->
+        <path d="M43 155H529V307H382V656H187V307H43Z"/>
+        <path clip-rule="evenodd" d="M788 149Q1041 149 1041 405Q1041 662 788 662Q540 662 540 405Q540 149 788 149ZM789 278C719 278 716 343 716 406C716 488 727 534 789 534C853 534 865 487 865 406C865 343 862 278 789 278Z"/>
+        <!-- KYO -->
+        <path d="M43 675H179V863L260 675H400L286 931L402 1246H257L181 1012V1246H43Z"/>
+        <path d="M418 675H551L589 866L625 675H755L654 1033V1246H515V1033Z"/>
+        <path clip-rule="evenodd" d="M889 667Q1045 667 1045 854V1066Q1045 1253 889 1253Q729 1253 729 1066V854Q729 667 889 667ZM888 785Q855 785 855 854V1069Q855 1138 888 1138Q920 1138 920 1069V854Q920 785 888 785Z"/>
+      </clipPath>
+    </defs>
+    <g clip-path="url(#tokyo-type)">
+      <image href="edition-06/ps-17-b.png" width="1086" height="1448" preserveAspectRatio="xMidYMid slice"/>
+    </g>
+    <g font-weight="700" font-size="29">
+      <text x="44" y="93" font-size="65" letter-spacing="12">夜行</text>
+      <text x="1041" y="87" text-anchor="end" letter-spacing="1">AFTER DARK</text>
+    </g>
+    <path d="M364 76H723m-28 -26 29 26 -29 26" stroke="currentColor" stroke-width="6" fill="none"/>
+    <path d="M46 1295H1041" stroke="currentColor" stroke-width="3"/>
+    <text x="47" y="1380" font-size="31" font-weight="500" letter-spacing="2">灯一变，人群就有了方向。</text>
+    <text x="1040" y="1380" text-anchor="end" font-size="26" class="mono" letter-spacing="1">TOKYO  /  JAPAN</text>
+  </svg>
+</article>
+
+<!-- PS-18 越框留影 · 出水 -->
+<article id="ps-18-a">
+  <img src="edition-06/ps-18-a.png" alt="座头鲸的头部从橘色圆窗向左跃出">
+  <svg viewBox="0 0 1086 1448">
+    <text x="56" y="78" class="mono" font-size="20" letter-spacing="3">PACIFIC OCEAN</text>
+    <text x="51" y="1225" class="en" font-weight="700" font-size="205" letter-spacing="-7" textLength="730" lengthAdjust="spacingAndGlyphs">BREACH</text>
+    <text x="1021" y="1221" text-anchor="end" class="cn" font-size="109" font-weight="700" letter-spacing="-4">出水</text>
+    <path d="M61 1272H1024" fill="none" stroke="currentColor" stroke-width="2.3"/>
+    <text x="61" y="1334" font-size="28" letter-spacing=".2">Humpback whale</text>
+    <text x="61" y="1373" font-size="28" font-family="Baskerville" font-style="italic">Megaptera novaeangliae</text>
+    <circle cx="587" cy="1350" r="9" fill="#e45412"/>
+    <text x="625" y="1360" class="cn" font-size="26" letter-spacing="1">海面合拢前，一座山悬在空中。</text>
+  </svg>
+</article>
+
+<!-- PS-18 越框留影 · 升空 -->
+<article id="ps-18-b">
+  <img src="edition-06/ps-18-b.png" alt="航天飞机与尾焰从矩形地面照片的上缘升起">
+  <svg viewBox="0 0 1086 1448">
+    <path d="M65 97H334M751 97H1020" stroke="currentColor" stroke-width="3"/>
+    <text x="65" y="151" font-size="25" font-weight="500" letter-spacing="3">SPACE SHUTTLE</text>
+    <text x="65" y="192" font-size="25" font-weight="500" letter-spacing="3">ATLANTIS</text>
+    <text x="1022" y="180" font-size="72" font-weight="600" text-anchor="end">升　空</text>
+    <text x="54" y="1389" class="sans" font-size="222" font-weight="900" letter-spacing="-11" textLength="955" lengthAdjust="spacingAndGlyphs">LIFTOFF</text>
+  </svg>
+</article>
+
+<!-- PS-19 局部放大 · 夜巡 -->
+<article id="ps-19-a" class="lens">
+  <img class="base" src="edition-06/ps-19-a.png" alt="枝头的大角鸮正面">
+  <div class="shade"></div>
+  <div class="zoom"><img src="edition-06/ps-19-a.png" alt="左侧虹膜放大"></div>
+  <svg viewBox="0 0 1086 1448">
+    <g transform="translate(404 534)" fill="none" stroke="#fbc642" stroke-width="2">
+      <circle r="223"/>
+      <path transform="rotate(0)" d="M0 -229v-36"/>
+      <path transform="rotate(5)" d="M0 -229v-7"/>
+      <path transform="rotate(10)" d="M0 -229v-7"/>
+      <path transform="rotate(15)" d="M0 -229v-17"/>
+      <path transform="rotate(20)" d="M0 -229v-7"/>
+      <path transform="rotate(30)" d="M0 -229v-17"/>
+      <path transform="rotate(45)" d="M0 -229v-17"/>
+      <path transform="rotate(60)" d="M0 -229v-17"/>
+      <path transform="rotate(70)" d="M0 -229v-7"/>
+      <path transform="rotate(75)" d="M0 -229v-17"/>
+      <path transform="rotate(80)" d="M0 -229v-7"/>
+      <path transform="rotate(85)" d="M0 -229v-7"/>
+      <path transform="rotate(90)" d="M0 -229v-36"/>
+      <path transform="rotate(95)" d="M0 -229v-7"/>
+      <path transform="rotate(100)" d="M0 -229v-7"/>
+      <path transform="rotate(105)" d="M0 -229v-17"/>
+      <path transform="rotate(110)" d="M0 -229v-7"/>
+      <path transform="rotate(120)" d="M0 -229v-17"/>
+      <path transform="rotate(135)" d="M0 -229v-17"/>
+      <path transform="rotate(150)" d="M0 -229v-17"/>
+      <path transform="rotate(160)" d="M0 -229v-7"/>
+      <path transform="rotate(165)" d="M0 -229v-17"/>
+      <path transform="rotate(170)" d="M0 -229v-7"/>
+      <path transform="rotate(175)" d="M0 -229v-7"/>
+      <path transform="rotate(180)" d="M0 -229v-36"/>
+      <path transform="rotate(185)" d="M0 -229v-7"/>
+      <path transform="rotate(190)" d="M0 -229v-7"/>
+      <path transform="rotate(195)" d="M0 -229v-17"/>
+      <path transform="rotate(200)" d="M0 -229v-7"/>
+      <path transform="rotate(210)" d="M0 -229v-17"/>
+      <path transform="rotate(225)" d="M0 -229v-17"/>
+      <path transform="rotate(240)" d="M0 -229v-17"/>
+      <path transform="rotate(250)" d="M0 -229v-7"/>
+      <path transform="rotate(255)" d="M0 -229v-17"/>
+      <path transform="rotate(260)" d="M0 -229v-7"/>
+      <path transform="rotate(265)" d="M0 -229v-7"/>
+      <path transform="rotate(270)" d="M0 -229v-36"/>
+      <path transform="rotate(275)" d="M0 -229v-7"/>
+      <path transform="rotate(280)" d="M0 -229v-7"/>
+      <path transform="rotate(285)" d="M0 -229v-17"/>
+      <path transform="rotate(290)" d="M0 -229v-7"/>
+      <path transform="rotate(300)" d="M0 -229v-17"/>
+      <path transform="rotate(315)" d="M0 -229v-17"/>
+      <path transform="rotate(330)" d="M0 -229v-17"/>
+      <path transform="rotate(340)" d="M0 -229v-7"/>
+      <path transform="rotate(345)" d="M0 -229v-17"/>
+      <path transform="rotate(350)" d="M0 -229v-7"/>
+      <path transform="rotate(355)" d="M0 -229v-7"/>
+    </g>
+    <g class="mono" font-size="22" fill="#fff6c1">
+      <text x="55" y="78" letter-spacing="2">OPTICAL STUDIES</text>
+      <text x="1027" y="78" text-anchor="end" letter-spacing="2">IRIS  /  2.85×</text>
+    </g>
+    <g transform="translate(62 837)" fill="#ffce4a">
+      <circle cx="22" cy="22" r="21"/><circle cx="22" cy="22" r="11" fill="#241d12"/>
+      <text x="63" y="31" font-size="27" letter-spacing="4">大角鸮</text>
+      <text x="962" y="31" text-anchor="end" font-size="32" font-family="Baskerville" font-style="italic">Bubo virginianus</text>
+    </g>
+    <text x="44" y="1055" class="en" font-weight="400" font-size="198" letter-spacing="-8">Night</text>
+    <text x="64" y="1255" class="en" font-size="198" letter-spacing="-7">Watch</text>
+    <text x="1000" y="1222" text-anchor="end" class="cn" font-size="107" letter-spacing="5" fill="#ffce4a">夜巡</text>
+    <path d="M60 1302H1028" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <text x="61" y="1372" class="cn" font-size="29" letter-spacing="3">枝头没有动静，林子却醒着。</text>
+    <text x="1023" y="1372" font-size="21" text-anchor="end" letter-spacing="3">GREAT HORNED OWL</text>
+  </svg>
+</article>
+
+<!-- PS-19 局部放大 · 月末 -->
+<article id="ps-19-b" class="lens">
+  <img class="base" src="edition-06/ps-19-b.png" alt="腕表的指针与日历窗原位">
+  <div class="zoom"><img src="edition-06/ps-19-b.png" alt="原照中的 31 日历窗"></div>
+  <svg viewBox="0 0 1086 1448">
+    <g class="mono" font-size="22" letter-spacing="2">
+      <text x="58" y="74">OPTICAL STUDIES</text>
+      <text x="1028" y="74" text-anchor="end">DATE WINDOW  /  2.30×</text>
+    </g>
+    <path d="M58 105H1028" stroke="currentColor" stroke-width="2.3"/>
+    <text x="47" y="275" font-size="166" font-weight="bold" letter-spacing="-5" textLength="743" lengthAdjust="spacingAndGlyphs">Month’s End</text>
+    <text x="1030" y="270" text-anchor="end" font-size="93" font-weight="600" fill="#ce4025">月末</text>
+    <text x="61" y="363" class="cn" font-size="30" letter-spacing="3">过了今晚，日历又翻回一号。</text>
+    <g fill="none" stroke="#ce4025" stroke-width="5"><path d="M935 352h88m-22 -21 22 21 -22 21"/><circle cx="917" cy="352" r="4"/></g>
+    <g transform="translate(741 1115)" fill="none" stroke="#ff633f" stroke-width="2">
+      <circle r="246"/>
+      <path transform="rotate(0)" d="M0 -252v-36"/>
+      <path transform="rotate(5)" d="M0 -252v-7"/>
+      <path transform="rotate(10)" d="M0 -252v-7"/>
+      <path transform="rotate(15)" d="M0 -252v-17"/>
+      <path transform="rotate(20)" d="M0 -252v-7"/>
+      <path transform="rotate(30)" d="M0 -252v-17"/>
+      <path transform="rotate(45)" d="M0 -252v-17"/>
+      <path transform="rotate(60)" d="M0 -252v-17"/>
+      <path transform="rotate(70)" d="M0 -252v-7"/>
+      <path transform="rotate(75)" d="M0 -252v-17"/>
+      <path transform="rotate(80)" d="M0 -252v-7"/>
+      <path transform="rotate(85)" d="M0 -252v-7"/>
+      <path transform="rotate(90)" d="M0 -252v-36"/>
+      <path transform="rotate(95)" d="M0 -252v-7"/>
+      <path transform="rotate(100)" d="M0 -252v-7"/>
+      <path transform="rotate(105)" d="M0 -252v-17"/>
+      <path transform="rotate(110)" d="M0 -252v-7"/>
+      <path transform="rotate(120)" d="M0 -252v-17"/>
+      <path transform="rotate(135)" d="M0 -252v-17"/>
+      <path transform="rotate(150)" d="M0 -252v-17"/>
+      <path transform="rotate(160)" d="M0 -252v-7"/>
+      <path transform="rotate(165)" d="M0 -252v-17"/>
+      <path transform="rotate(170)" d="M0 -252v-7"/>
+      <path transform="rotate(175)" d="M0 -252v-7"/>
+      <path transform="rotate(180)" d="M0 -252v-36"/>
+      <path transform="rotate(185)" d="M0 -252v-7"/>
+      <path transform="rotate(190)" d="M0 -252v-7"/>
+      <path transform="rotate(195)" d="M0 -252v-17"/>
+      <path transform="rotate(200)" d="M0 -252v-7"/>
+      <path transform="rotate(210)" d="M0 -252v-17"/>
+      <path transform="rotate(225)" d="M0 -252v-17"/>
+      <path transform="rotate(240)" d="M0 -252v-17"/>
+      <path transform="rotate(250)" d="M0 -252v-7"/>
+      <path transform="rotate(255)" d="M0 -252v-17"/>
+      <path transform="rotate(260)" d="M0 -252v-7"/>
+      <path transform="rotate(265)" d="M0 -252v-7"/>
+      <path transform="rotate(270)" d="M0 -252v-36"/>
+      <path transform="rotate(275)" d="M0 -252v-7"/>
+      <path transform="rotate(280)" d="M0 -252v-7"/>
+      <path transform="rotate(285)" d="M0 -252v-17"/>
+      <path transform="rotate(290)" d="M0 -252v-7"/>
+      <path transform="rotate(300)" d="M0 -252v-17"/>
+      <path transform="rotate(315)" d="M0 -252v-17"/>
+      <path transform="rotate(330)" d="M0 -252v-17"/>
+      <path transform="rotate(340)" d="M0 -252v-7"/>
+      <path transform="rotate(345)" d="M0 -252v-17"/>
+      <path transform="rotate(350)" d="M0 -252v-7"/>
+      <path transform="rotate(355)" d="M0 -252v-7"/></g>
+  </svg>
+</article>
+
+<!-- PS-20 透视落字 · 漫游 -->
+<article id="ps-20-a">
+  <img src="edition-06/ps-20-a.png" alt="黄线公路在红岩之间转弯">
+  <div class="paint" style="transform:matrix3d(0.344,0,0,0,-0.1261344944,-0.312327044,0,-0.0008727625,0,0,1,0,188,785,0,1)">
+    <svg viewBox="0 0 1000 650"><text x="0" y="647" textLength="996" lengthAdjust="spacingAndGlyphs">ROAM</text></svg>
+  </div>
+  <svg viewBox="0 0 1086 1448">
+    <text x="916" y="102" text-anchor="end" class="sans" font-size="27" font-weight="500" letter-spacing="1">VALLEY OF FIRE</text>
+    <text x="916" y="145" text-anchor="end" class="sans" font-size="22" letter-spacing="6">NEVADA</text>
+    <path fill="none" stroke="currentColor" stroke-width="4" d="M948 65v96"/>
+    <text x="979" y="104" class="sans" font-size="47" font-weight="600">漫<tspan x="979" dy="54">游</tspan></text>
+    <text x="1033" y="1400" fill="#fff4dc" text-anchor="end" font-size="25" letter-spacing="4">路在前面拐了个弯。</text>
+  </svg>
+</article>
+
+<!-- PS-20 透视落字 · 潜泳 -->
+<article id="ps-20-b">
+  <img src="edition-06/ps-20-b.png" alt="泳池的水上与水下在画面中心相接">
+  <div class="paint" style="transform:matrix3d(0.388,0,0,0,-0.5149792722,-0.670990327,0,-0.0009427299,0,0,1,0,351,974,0,1)">
+    <svg viewBox="0 0 1000 650"><defs><linearGradient id="lagoon" x2="0%" y2="100%"><stop stop-color="#044668"/><stop offset=".35" stop-color="#57f8f0"/><stop offset="1" stop-color="#d7ffef"/></linearGradient></defs><text x="0" y="647" textLength="996" lengthAdjust="spacingAndGlyphs">SWIM</text></svg>
+  </div>
+  <svg viewBox="0 0 1086 1448">
+    <text x="543" y="594" text-anchor="middle" font-size="84" font-weight="600" letter-spacing="5">潜　泳</text>
+    <text x="543" y="661" text-anchor="middle" font-size="22" font-weight="500" letter-spacing="5">BELOW THE SURFACE</text>
+    <text x="543" y="812" text-anchor="middle" class="cn" fill="#0a3252" font-size="28" letter-spacing="5">入水，听见自己的心跳。</text>
+  </svg>
+</article>
+
+<!-- PS-21 时光切片 · 破晓 -->
+<article id="ps-21-a">
+  <img src="edition-06/ps-21-a.png" alt="从星夜到天光的七段富士山云海，模拟光色">
+  <svg viewBox="0 0 1086 1448">
+    <g text-anchor="middle" font-size="116" class="en">
+      <text x="78" y="211">S</text>
+      <text x="230" y="211">U</text>
+      <text x="381" y="211">N</text>
+      <text x="537" y="211">R</text>
+      <text x="693" y="211" fill="#322438">I</text>
+      <text x="849" y="211" fill="#322438">S</text>
+      <text x="1007" y="211" fill="#322438">E</text>
+    </g>
+    <g transform="translate(82 1038)">
+      <text class="cn" font-size="106" letter-spacing="24">破晓</text>
+      <path d="M0 50H230" stroke="currentColor" stroke-width="2"/>
+      <text y="107" font-size="26" letter-spacing="6">MOUNT FUJI</text>
+      <text y="172" font-size="25" class="cn" letter-spacing="3">天亮以前，山先醒了。</text>
+    </g>
+  </svg>
+</article>
+
+<!-- PS-21 时光切片 · 入夜 -->
+<article id="ps-21-b">
+  <img src="edition-06/ps-21-b.png" alt="金门大桥从白昼进入星夜的五片模拟光影">
+  <svg viewBox="0 0 1086 1448">
+    <g class="sans" font-size="159" font-weight="700" text-anchor="middle" transform="skewX(-15.4)">
+      <text x="188" y="254" fill="#142a45">N</text>
+      <text x="443" y="254" fill="#142a45">I</text>
+      <text x="663" y="254" fill="#fff1d3">G</text>
+      <text x="880" y="254" fill="#fff1d3">H</text>
+      <text x="1044" y="254" fill="#fff1d3">T</text>
+    </g>
+    <g fill="#fff6df">
+      <text x="1015" y="474" text-anchor="end" font-weight="500" font-size="78" letter-spacing="12">入夜</text>
+      <text x="1005" y="537" text-anchor="end" class="cn" font-size="27" letter-spacing="3">日光退去，桥灯接上。</text>
+      <path d="M62 1322H1025" stroke="#fff6df" stroke-width="2"/>
+      <text x="62" y="1382" font-size="27" font-weight="500" letter-spacing="4">GOLDEN GATE BRIDGE</text>
+      <text x="1025" y="1382" text-anchor="end" class="mono" font-size="24" letter-spacing="2">SAN FRANCISCO</text>
+    </g>
+  </svg>
+</article>
+</html>

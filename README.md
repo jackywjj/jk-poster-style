@@ -2,7 +2,7 @@
 
 [浏览线上 Demo](https://www.aifarmnote.com/jk-poster-style/)　｜　[关于我](https://www.aifarmnote.com/jk-poster-style/about.html)　｜　[使用指南](references/guide.md)　｜　[GitHub](https://github.com/jackywjj/jk-poster-style)
 
-从参考图学习可复用的海报构图，按风格编号制作新海报。[静态展厅](demo/index.html) 已收录 **16 种风格、32 张原创样张**。本地打开可查看原图并另存，通过网站访问可直接下载。样张中的品牌、活动、日期和日记是设计示例。
+从参考图学习可复用的海报构图，按风格编号制作新海报。[静态展厅](demo/index.html) 已收录 **21 种风格、42 张原创样张**。本地打开可查看原图并另存，通过网站访问可直接下载。样张中的品牌、活动、日期和日记是设计示例。
 
 ## 使用
 
@@ -12,6 +12,8 @@
 
 - 学习更新　`用 $jk-poster-style 跑海报工作流，吸收这批 PDF。列出写回的做法、可改进的旧风格和新构图候选。`
 - 穿字入白　`用 $jk-poster-style 的 PS-16 把这张照片做成 3∶4 海报。保留原来的视角和主体比例，从画面取色。让主体穿过大字进入留白，右上角保留完整原图小窗。`
+- 照片选型　`用 $jk-poster-style 看这张照片，先指出不可改动的细节，再从 PS-16 至 PS-21 选一个合适的构图。给出理由，保留原图，另做一张 3∶4 海报。`
+- 局部放大　`用 $jk-poster-style 的 PS-19 把这张机械表照片做成「摆轮」海报。原位放大摆轮，镜外转成黑白，保留原有刻度，不重绘表盘。`
 - 制作单张　`用 $jk-poster-style 的 PS-04 做一张 1080 × 1440 诗会海报，主题「雨」，9 月 18 日晚七点，松林书屋。导出 JPG 和可改文字的源稿。`
 - 制作系列　`用 $jk-poster-style 的 PS-10 做两张 3∶4 器物图录，一张展示六件茶具，一张放大其中的茶壶，题栏和日期位置不变。`
 - 随形题注　`用 $jk-poster-style 的 PS-11 做一张 3∶4 的《听潮》海报。放大一枚海螺，顺着螺壳外沿留白排题，标出螺塔和壳口，保留可编辑文字。`
@@ -23,7 +25,7 @@
 
 ## 照片转海报
 
-按[八步流程](references/photo-posters.md)从原照判断构图，按[十段式提示词](references/workflow.md#十段式提示词)写清保护项与验收条件。原图小窗按需加入，使用 [Node.js 工具](scripts/embed_original.cjs)从原始照片等比缩放，另存新 PNG。先排字，再嵌原照，二维码最后贴。运行环境、保护区和选位见[原图小窗](references/guide.md#原图小窗)。
+按[八步流程](references/photo-posters.md)观察原照，用[六种摄影构图](references/photo-posters.md#六种摄影构图怎么选)判断题名、边框、局部与光线怎样参与画面，按[十段式提示词](references/workflow.md#十段式提示词)写清保护项与验收条件。原图小窗按需加入，使用 [Node.js 工具](scripts/embed_original.cjs)从原始照片等比缩放，另存新 PNG。先排字，再嵌原照，二维码最后贴。运行环境、保护区和选位见[原图小窗](references/guide.md#原图小窗)。
 
 ```bash
 node scripts/embed_original.cjs poster.png photo.jpg -o poster-proof.png --corner tr --width 16
@@ -90,7 +92,21 @@ python3 scripts/embed_qr.py poster.png signup.png map.png -o poster-final.png --
 
 《BLOOM》让花瓣遮住第一个 O 的部分弧线，《TIME》让塔尖从 I 与 M 之间升起。两张都能在[第五辑底稿](assets/edition-05.html)中调整短诗和小窗，《BLOOM》还可重排大字与花瓣的交点。见[选型与校稿](references/guide.md#第五辑--穿字入白)和[摄影来源与复做](references/materials-005.md)。
 
+## 第六辑 · 照片转海报
+
+| 风格 | 选用时机 | 原创样张 |
+| --- | --- | --- |
+| PS-17 字中藏景 | 一张连续的照片要从大字笔画里显现 | [潮线](demo/posters/ps-17-a.jpg) · [夜行](demo/posters/ps-17-b.jpg) |
+| PS-18 越框留影 | 主体有清晰轮廓和连接点，可以越过画框 | [出水](demo/posters/ps-18-a.jpg) · [升空](demo/posters/ps-18-b.jpg) |
+| PS-19 局部放大 | 想从全貌看清一处决定主题的细节 | [夜巡](demo/posters/ps-19-a.jpg) · [月末](demo/posters/ps-19-b.jpg) |
+| PS-20 透视落字 | 路面、泳道或墙面有明确的纵深方向 | [漫游](demo/posters/ps-20-a.jpg) · [潜泳](demo/posters/ps-20-b.jpg) |
+| PS-21 时光切片 | 同一景物在不同光线下仍有连续的轮廓 | [破晓](demo/posters/ps-21-a.jpg) · [入夜](demo/posters/ps-21-b.jpg) |
+
+[第六辑底稿](assets/edition-06.html) 可离线改字、换图。PS-17 的大字由 SVG 轮廓构成。PS-17、PS-19、PS-20 直接排用摄影素材，PS-18 依据原照重绘，PS-21 由单张照片模拟光线变化。见[构图选择](references/guide.md#第六辑--照片转海报)和[摄影来源与复做](references/materials-006.md)。
+
 ## 学习记录
+
+[005 · 五种摄影构图](references/study-005.md)　用海岸与街景、鲸与航天飞机、眼睛与表盘、公路与泳池、山与桥验证 PS-17 至 PS-21。[批次 2026-12-27-04](archive/2026-12-27-04/manifest.json) 记录十张原照与十张确认稿的对应关系。
 
 [004 · 从提示词到照片海报](references/study-004.md)　吸收图文冲突处理、取色与分层校稿。通过向日葵和钟楼两种题材验证「穿字入白」，独立收录为 PS-16。[批次 2026-12-27-03](archive/2026-12-27-03/manifest.json) 记录两张摄影原照与两张确认稿的指纹和归类。
 

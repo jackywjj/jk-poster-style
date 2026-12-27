@@ -23,7 +23,7 @@ h1,h2 { margin:0; font:600 clamp(46px,4.65vw,78px)/1.15 var(--song); letter-spac
 h1 span { display:inline-block; margin-left:-.17em; color:var(--accent); font:400 .94em/1 "Snell Roundhand","URW Chancery L","Brush Script MT",cursive; letter-spacing:-.04em; transform:translateY(.18em) rotate(-10deg) }
 .count { font-size:14px; color:var(--muted); letter-spacing:.035em; font-variant-numeric:tabular-nums }
 .toolbar { margin-bottom:24px; border-bottom:1px solid var(--line); gap:14px }
-nav { flex:1; justify-content:space-between; gap:0 12px; flex-wrap:wrap }
+nav { flex:1; justify-content:space-between; gap:0 8px; flex-wrap:wrap }
 nav button { position:relative; min-height:54px; color:var(--muted); white-space:nowrap }
 nav button[aria-pressed=true],nav button:hover { color:var(--ink) }
 nav button[aria-pressed=true] { font-weight:600 }
@@ -67,13 +67,13 @@ blockquote { margin:12px 0 0; background:var(--mat); padding:15px 20px; line-hei
 @media (hover:hover) and (prefers-reduced-motion:no-preference) {
   .card:hover img { transform:translateY(-3px) scale(1.025) }
 }
-@media (max-width:1439px) {
-  nav { column-gap:8px }
-}
-@media (max-width:1359px) {
-  nav { display:grid; grid-template-columns:repeat(9,max-content); max-width:920px }
+@media (max-width:1759px) {
+  nav { display:grid; grid-template-columns:repeat(11,max-content); max-width:1200px }
   nav button { min-height:42px }
-  nav button:first-child { grid-row:span 2; align-self:center }
+}
+@media (min-width:640px) and (max-width:920px) {
+  nav { grid-template-columns:repeat(8,max-content) }
+  nav button:first-child { grid-row:span 3; align-self:center }
 }
 @media (max-width:1120px) {
   #grid { grid-template-columns:repeat(4,minmax(0,1fr)) }
@@ -119,8 +119,7 @@ blockquote { margin:12px 0 0; background:var(--mat); padding:15px 20px; line-hei
 }
 @media (max-width:639px) {
   nav { grid-template-columns:repeat(4,max-content) }
-  nav button:first-child { grid-area:1 / 1 / 2 / -1; justify-self:start }
-  .sizes { bottom:auto; top:0 }
+  .sizes { bottom:8px }
   .sizes button { height:33px }
 }
 @media (max-width:520px) {
